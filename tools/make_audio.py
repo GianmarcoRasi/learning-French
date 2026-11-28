@@ -25,8 +25,9 @@ The script stops if one is missing. Single letters in `code` are fine: the
 voice says the letter.
 
 - `repeat` blocks are read in order. A list item of the form
-  `**French** (*Italiano*) notes` is a drill: French, Italian, notes,
-  "Répète", French again, then a pause long enough to repeat.
+  `**French** (*Italiano*) notes` is a drill: French, Italian, notes, then
+  the French twice and a pause long enough to repeat. "Écoute et répète" is
+  said once per track, before its first drill.
 - `listen` blocks are played twice: first the French only, then line by line
   with the Italian translation. A list item may start with a bold speaker
   label (`**Léa :** ...`); speakers get a female (f) or male (m) voice as
@@ -79,7 +80,8 @@ CHIRP_STAND_INS = {
 }
 
 FRENCH_RATE = "-10%"      # slightly slower than normal speech
-ECHO_RATE = "-20%"        # the French repeated right before the pause
+ECHO_RATE = "-20%"        # the French said twice right before the pause
+ECHO_GAP = 0.8            # between the two times the French is said
 TRANSLATION_RATE = "+0%"
 
 TRANSLATION_GAP = 0.25    # between a French sentence and its Italian translation
@@ -115,7 +117,6 @@ FRENCH_ONLY_SOURCE = "french-italian"   # the lessons the French-only version is
 
 # What the voice says around the lesson text, in French.
 DRILL_START = "Écoute et répète."
-REPEAT = "Répète."
 FIRST_LISTEN = "Première écoute. Écoute sans lire."
 SECOND_LISTEN = "Deuxième écoute, avec la traduction."
 READ_ALOUD = "Maintenant, lis le texte à voix haute."
@@ -269,18 +270,18 @@ def prompt(fr, tr, key, french_only=False):
     return [("fr", fr)] if french_only else [("fr", fr), ("tr", tr[key])]
 
 
-def repeat_script(body, tr, french_only=False):
+def repeat_script(body, tr, french_only=False, prompted=False):
+    """The steps of a repeat block. `prompted`: "Écoute et répète" was already
+    said earlier in the track, so it is not said again."""
     steps = []
-    in_drill = False
     for kind, text in elements(body):
         m = DRILL_RE.match(text) if kind == "item" else None
         if not m:
-            in_drill = False
             steps += read(segments(text, tr, french_only), tr) + [("pause", 0.4 if kind == "heading" else 0.1)]
             continue
-        if not in_drill:
+        if not prompted:
             steps += read(prompt(DRILL_START, tr, "drill_start", french_only), tr) + [("pause", 0.3)]
-            in_drill = True
+            prompted = True
         fr, translated = clean(m["fr"]), clean(translation(m, tr))
         if french_only:
             steps += say(FRENCH, fr) + [("pause", SENTENCE_GAP)]
@@ -288,7 +289,8 @@ def repeat_script(body, tr, french_only=False):
             steps += (say(FRENCH, fr) + [("pause", TRANSLATION_GAP)]
                       + say(tr["voice"], translated) + [("pause", SENTENCE_GAP)])
         steps += read(segments(m["rest"], tr, french_only), tr)
-        steps += say(FRENCH, REPEAT) + [("pause", 0.3)] + say(FRENCH, fr, ECHO_RATE) + [("repeat_pause",)]
+        steps += (say(FRENCH, fr, ECHO_RATE) + [("pause", ECHO_GAP)]
+                  + say(FRENCH, fr, ECHO_RATE) + [("repeat_pause",)])
     return steps
 
 
@@ -347,7 +349,9 @@ def lesson_tracks(text, tr, french_only=False):
     for m in BLOCK_RE.finditer(version(text, french_only)):
         body = DETAILS_RE.sub("", m["body"])
         if m["mode"] == "repeat":
-            steps = repeat_script(body, tr, french_only)
+            done = tracks.get(m["name"], [])
+            prompted = any(s[0] == "say" and s[3] == DRILL_START for s in done)
+            steps = repeat_script(body, tr, french_only, prompted)
         else:
             steps = listen_script(body, m["voices"], tr, french_only)
         tracks.setdefault(m["name"], []).extend(steps)
