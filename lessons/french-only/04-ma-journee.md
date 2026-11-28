@@ -229,7 +229,7 @@ je fais · tu fais · il / elle / on fait · nous faisons · vous faites · ils 
 
 🎧 [06-exercices.mp3](../../audio/french-only/04-ma-journee/06-exercices.mp3)
 
-Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin.
+Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice.
 
 ### Exercice 1 — Les nombres
 
@@ -242,6 +242,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. (*cinquantuno*)
 6. (*sessantotto*)
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vingt et un · 2. vingt-sept · 3. trente-trois · 4. quarante-quatre · 5. cinquante et un · 6. soixante-huit
+
+</details>
+
 ### Exercice 2 — Quelle heure est-il ?
 
 Écris l'heure en lettres.
@@ -252,6 +259,18 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 4. 1 h 45
 5. 12 h 00
 6. 4 h 20
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Il est sept heures.
+2. Il est neuf heures et quart. (ou : Il est neuf heures quinze.)
+3. Il est dix heures et demie. (ou : Il est dix heures trente.)
+4. Il est deux heures moins le quart. (ou : Il est une heure quarante-cinq.)
+5. Il est midi. (ou : Il est douze heures.)
+6. Il est quatre heures vingt.
+
+</details>
 
 ### Exercice 3 — Les verbes pronominaux
 
@@ -264,6 +283,13 @@ Complète avec le verbe au présent.
 5. Vous ___ comment ? — s'appeler
 6. Elles ___ vite. — s'habiller
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. me réveille · 2. te lèves · 3. se couche · 4. nous reposons · 5. vous appelez · 6. s'habillent
+
+</details>
+
 ### Exercice 4 — Le verbe faire
 
 1. Qu'est-ce que tu ___ ce soir ?
@@ -272,6 +298,13 @@ Complète avec le verbe au présent.
 4. Je ___ la cuisine.
 5. Vous ___ du sport ?
 6. Ma sœur ne ___ pas le ménage.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. fais · 2. faisons · 3. font · 4. fais · 5. faites · 6. fait
+
+</details>
 
 ### Exercice 5 — Traduis en français
 
@@ -282,40 +315,8 @@ Complète avec le verbe au présent.
 5. (*La domenica non lavoriamo: ci riposiamo.*)
 6. (*Il treno è alle diciotto e quaranta.*)
 
-### Exercice 6 — Écriture
-
-**a)** Raconte ta journée en huit à dix phrases : à quelle heure tu te réveilles, tu te lèves, tu travailles ou tu étudies, tu manges et tu te couches.
-
-**b)** Écris ta semaine : qu'est-ce que tu fais le lundi, le mardi… et le week-end ?
-
-Lis à voix haute ce que tu as écrit.
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions</b></summary>
-
-**Exercice 1**
-
-1. vingt et un · 2. vingt-sept · 3. trente-trois · 4. quarante-quatre · 5. cinquante et un · 6. soixante-huit
-
-**Exercice 2**
-
-1. Il est sept heures.
-2. Il est neuf heures et quart. (ou : Il est neuf heures quinze.)
-3. Il est dix heures et demie. (ou : Il est dix heures trente.)
-4. Il est deux heures moins le quart. (ou : Il est une heure quarante-cinq.)
-5. Il est midi. (ou : Il est douze heures.)
-6. Il est quatre heures vingt.
-
-**Exercice 3**
-
-1. me réveille · 2. te lèves · 3. se couche · 4. nous reposons · 5. vous appelez · 6. s'habillent
-
-**Exercice 4**
-
-1. fais · 2. faisons · 3. font · 4. fais · 5. faites · 6. fait
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Quelle heure est-il ? — Il est trois heures et demie.
 2. Je me lève à sept heures moins le quart.
@@ -324,13 +325,28 @@ Lis à voix haute ce que tu as écrit.
 5. Le dimanche, nous ne travaillons pas : nous nous reposons. (ou : Le dimanche, on ne travaille pas : on se repose.)
 6. Le train est à dix-huit heures quarante.
 
-**Exercice 6 — exemple**
+</details>
+
+### Exercice 6 — Écriture
+
+**a)** Raconte ta journée en huit à dix phrases : à quelle heure tu te réveilles, tu te lèves, tu travailles ou tu étudies, tu manges et tu te couches.
+
+**b)** Écris ta semaine : qu'est-ce que tu fais le lundi, le mardi… et le week-end ?
+
+Lis à voix haute ce que tu as écrit.
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple**
 
 a) Je me réveille à sept heures, mais je me lève à sept heures et quart. Je me lave et je m'habille. Je travaille dans un bureau, de neuf heures à cinq heures et demie. À une heure, je mange avec mes collègues. Le soir, je fais la cuisine et je regarde la télévision. Je me couche à onze heures.
 
 b) Le lundi et le mercredi, je fais du sport. Le mardi, j'étudie le français. Le jeudi, je mange avec ma sœur. Le vendredi soir, je me repose. Le samedi, je fais les courses et le ménage. Le dimanche, je fais une promenade avec mes amis.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -371,6 +387,13 @@ Pour chaque texte :
 5. Ils ont rendez-vous devant le cinéma.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, elle est libre l'après-midi · 3. vrai · 4. faux, ils regardent le film à seize heures trente · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-la-gare | Voyageur=m; Employée=f -->
 ### Dialogue 2 — À la gare
 
@@ -398,6 +421,13 @@ Pour chaque texte :
 5. Le train arrive à Bordeaux à minuit et demi.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, il prend le train demain matin · 2. vrai · 3. vrai · 4. vrai · 5. faux, il arrive à midi et demi
+
+</details>
+
 <!-- audio:listen 10-la-journee-de-thomas -->
 ### Texte — La journée de Thomas
 
@@ -418,13 +448,7 @@ Je m'appelle Thomas. J'ai trente-quatre ans, et je suis boulanger à Toulouse. M
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, elle est libre l'après-midi · 3. vrai · 4. faux, ils regardent le film à seize heures trente · 5. vrai
-
-**Dialogue 2 :** 1. faux, il prend le train demain matin · 2. vrai · 3. vrai · 4. vrai · 5. faux, il arrive à midi et demi
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Il a trente-quatre ans.
 2. Il se lève à trois heures du matin.
