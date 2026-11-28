@@ -26,7 +26,7 @@ voice says the letter.
 
 - `repeat` blocks are read in order. A list item of the form
   `**French** (*Italiano*) notes` is a drill: French, Italian, notes, then
-  the French twice and a pause long enough to repeat. "Écoute et répète" is
+  the French again and a pause long enough to repeat. "Écoute et répète" is
   said once per track, before its first drill.
 - `listen` blocks are played twice: first the French only, then line by line
   with the Italian translation. A list item may start with a bold speaker
@@ -80,8 +80,7 @@ CHIRP_STAND_INS = {
 }
 
 FRENCH_RATE = "-10%"      # slightly slower than normal speech
-ECHO_RATE = "-20%"        # the French said twice right before the pause
-ECHO_GAP = 0.8            # between the two times the French is said
+ECHO_RATE = "-20%"        # the French said again right before the pause
 TRANSLATION_RATE = "+0%"
 
 TRANSLATION_GAP = 0.25    # between a French sentence and its Italian translation
@@ -289,8 +288,7 @@ def repeat_script(body, tr, french_only=False, prompted=False):
             steps += (say(FRENCH, fr) + [("pause", TRANSLATION_GAP)]
                       + say(tr["voice"], translated) + [("pause", SENTENCE_GAP)])
         steps += read(segments(m["rest"], tr, french_only), tr)
-        steps += (say(FRENCH, fr, ECHO_RATE) + [("pause", ECHO_GAP)]
-                  + say(FRENCH, fr, ECHO_RATE) + [("repeat_pause",)])
+        steps += say(FRENCH, fr, ECHO_RATE) + [("repeat_pause",)]
     return steps
 
 

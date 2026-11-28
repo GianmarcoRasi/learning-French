@@ -30,10 +30,10 @@ Pour réviser, il existe aussi une [version seulement en français](../french-on
 ## Partie 1 — Apprenons (*Part 1 — Let's learn*)
 
 <!-- bilingual -->
-Chaque section a une piste audio. (*Each section has an audio track.*) Au début, la voix te dit : « Écoute et répète. » (*At the start, the voice tells you: "Listen and repeat."*) Pour chaque mot ou chaque phrase, elle lit le français, puis l'anglais, puis elle redit deux fois le français et te laisse une pause : répète à voix haute, même si tu te sens un peu bizarre ! (*For each word or sentence, it reads the French, then the English, then says the French twice and leaves you a pause: repeat out loud, even if you feel a little silly!*) Parler, c'est la seule façon d'apprendre à parler. (*Speaking is the only way to learn to speak.*)
+Chaque section a une piste audio. (*Each section has an audio track.*) Au début, la voix te dit : « Écoute et répète. » (*At the start, the voice tells you: "Listen and repeat."*) Pour chaque mot ou chaque phrase, elle lit le français, puis l'anglais, puis elle redit le français et te laisse une pause : répète à voix haute, même si tu te sens un peu bizarre ! (*For each word or sentence, it reads the French, then the English, then says the French again and leaves you a pause: repeat out loud, even if you feel a little silly!*) Parler, c'est la seule façon d'apprendre à parler. (*Speaking is the only way to learn to speak.*)
 <!-- /bilingual -->
 <!-- french-only
-Chaque section a une piste audio. Au début, la voix te dit : « Écoute et répète. » Pour chaque mot ou chaque phrase, elle lit le français, puis le redit deux fois et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
+Chaque section a une piste audio. Au début, la voix te dit : « Écoute et répète. » Pour chaque mot ou chaque phrase, elle lit le français, puis le redit et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
 -->
 <!-- /audio -->
 
