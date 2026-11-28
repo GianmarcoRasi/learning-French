@@ -23,6 +23,7 @@ Usage:
 """
 
 import argparse
+import hashlib
 import html
 import re
 import shutil
@@ -853,6 +854,18 @@ def redirect(target):
 """
 
 
+AUDIO_URL = re.compile(r'(href|data-src)="\.\./(audio/[^"?]+\.mp3)"')
+
+
+def versioned_audio(text):
+    """Add ?v=<hash of the file> to each track URL, so that browsers load a
+    rebuilt track instead of the copy they have in their cache."""
+    def add(m):
+        digest = hashlib.sha1((ROOT / m[2]).read_bytes()).hexdigest()[:10]
+        return f'{m[1]}="../{m[2]}?v={digest}"'
+    return AUDIO_URL.sub(add, text)
+
+
 def build(out):
     if out.exists():
         shutil.rmtree(out)
@@ -897,8 +910,8 @@ def build(out):
         title = re.sub(r"\s*\(.*\)$", "", titles.get("french-only") or next(iter(titles.values())))
         target = out / "lessons" / f"{stem}.html"
         target.write_text(
-            page(title, body, "../", bar + toc_html(toc), f"<script>{SCRIPT}</script>",
-                 f"<script>{HEAD_SCRIPT}</script>"),
+            versioned_audio(page(title, body, "../", bar + toc_html(toc), f"<script>{SCRIPT}</script>",
+                                 f"<script>{HEAD_SCRIPT}</script>")),
             encoding="utf-8",
         )
 
