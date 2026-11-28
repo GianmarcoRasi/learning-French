@@ -23,7 +23,7 @@
 <!-- audio:repeat 00-introduction -->
 ## Partie 1 — Apprenons
 
-Chaque section a une piste audio. Au début, la voix te dit : « Écoute et répète. » Pour chaque mot ou chaque phrase, elle lit le français, puis le redit deux fois et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
+Chaque section a une piste audio. Au début, la voix te dit : « Écoute et répète. » Pour chaque mot ou chaque phrase, elle lit le français, puis le redit et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
 <!-- /audio -->
 
 <!-- audio:repeat 01-salutations -->

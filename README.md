@@ -83,7 +83,7 @@ for Italian speakers, and in [`lessons/french-english/`](lessons/french-english)
 speakers. It has two parts:
 
 1. **Apprenons (Impariamo, Let's learn)** — new words, concepts and rules. The voice reads every
-   word or sentence in French, then in the translation, then says the French twice and leaves
+   word or sentence in French, then in the translation, then says the French again and leaves
    a pause for you to repeat aloud. It asks you to repeat only once, at the start of the track. The part ends with pen-and-paper
    exercises, including a writing exercise.
 2. **Lire et écouter (Leggere e ascoltare, Read and listen)** — dialogues, stories and sentences.
@@ -176,7 +176,7 @@ On salue de façon différente selon la personne. (*Si saluta in modo diverso se
   voices pause too long at a full stop. The pause sizes are constants at the top of
   `tools/make_audio.py`.
 - `repeat` blocks: drill items (list items starting with `**French** (*Italiano*)`)
-  get the French → Italian → notes → French → French → pause pattern; everything
+  get the French → Italian → notes → French again → pause pattern; everything
   else is read through. "Écoute et répète" is said once per track, before its first drill.
 - `listen` blocks: played once in French only, then line by line with the translation.
   Speakers get a female (`f`) or male (`m`) voice.
