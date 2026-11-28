@@ -64,10 +64,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".audio-cache"
 
-FRENCH = "fr-FR-DeniseNeural"
+# Google Chirp 3 HD voices (natural, needs an API key, see google_tts below).
+# Voices without "Chirp3-HD" in the name are read with the free edge-tts.
+FRENCH = "fr-FR-Chirp3-HD-Aoede"
 SPEAKER_VOICES = {
-    "f": ["fr-FR-DeniseNeural", "fr-FR-VivienneMultilingualNeural"],
-    "m": ["fr-FR-HenriNeural", "fr-FR-RemyMultilingualNeural"],
+    "f": ["fr-FR-Chirp3-HD-Aoede", "fr-FR-Chirp3-HD-Kore"],
+    "m": ["fr-FR-Chirp3-HD-Charon", "fr-FR-Chirp3-HD-Puck"],
+}
+
+# The voices that say a short word when a Chirp voice returns only silence.
+CHIRP_STAND_INS = {
+    "f": ["Kore", "Aoede", "Leda", "Zephyr", "Callirrhoe"],
+    "m": ["Puck", "Charon", "Orus", "Fenrir"],
 }
 
 FRENCH_RATE = "-10%"      # slightly slower than normal speech
@@ -88,7 +96,7 @@ REPEAT_MIN = 2.0
 TRANSLATIONS = {
     "french-italian": {
         "tag": "it",
-        "voice": "it-IT-ElsaNeural",
+        "voice": "it-IT-Chirp3-HD-Leda",
         "drill_start": "Ascolta e ripeti.",
         "first_listen": "Primo ascolto. Ascolta senza leggere.",
         "second_listen": "Secondo ascolto, con la traduzione.",
@@ -96,7 +104,7 @@ TRANSLATIONS = {
     },
     "french-english": {
         "tag": "en",
-        "voice": "en-US-JennyNeural",
+        "voice": "en-US-Chirp3-HD-Leda",
         "drill_start": "Listen and repeat.",
         "first_listen": "First listening. Listen without reading.",
         "second_listen": "Second listening, with the translation.",
@@ -374,6 +382,15 @@ def duration(path):
     return float(out.stdout)
 
 
+def max_volume(path):
+    """The loudest sample of the file, in dB (0 is the maximum)."""
+    out = subprocess.run(
+        ["ffmpeg", "-i", str(path), "-af", "volumedetect", "-f", "null", "-"],
+        check=True, capture_output=True, text=True,
+    )
+    return float(re.search(r"max_volume: (\S+) dB", out.stderr)[1])
+
+
 async def synthesize(voice, rate, text):
     """Return a cached WAV of the text, without the silence around it."""
     key = hashlib.sha1(f"{voice}|{rate}|{text}".encode()).hexdigest()
@@ -387,7 +404,70 @@ async def synthesize(voice, rate, text):
     return trimmed
 
 
+def google_tts(voice, rate, text, wav):
+    """Read the text with a Google Cloud Text-to-Speech voice into a WAV.
+
+    The API key is read from GOOGLE_TTS_API_KEY. In the cloud sessions it is
+    stored as a network secret for texttospeech.googleapis.com instead, and the
+    proxy puts it in the X-Goog-Api-Key header, so any placeholder works here.
+    """
+    import base64
+    import json
+    import ssl
+    import urllib.request
+
+    body = {
+        "input": {"text": text},
+        "voice": {"languageCode": "-".join(voice.split("-")[:2]), "name": voice},
+        "audioConfig": {
+            "audioEncoding": "LINEAR16",
+            "sampleRateHertz": SAMPLE_RATE,
+            "speakingRate": 1 + int(rate.rstrip("%")) / 100,
+        },
+    }
+    request = urllib.request.Request(
+        "https://texttospeech.googleapis.com/v1/text:synthesize",
+        data=json.dumps(body).encode(),
+        headers={
+            "Content-Type": "application/json",
+            "X-Goog-Api-Key": os.environ.get("GOOGLE_TTS_API_KEY", "set-by-proxy"),
+        },
+    )
+    context = ssl.create_default_context(cafile=os.environ.get("SSL_CERT_FILE"))
+    with urllib.request.urlopen(request, context=context, timeout=60) as response:
+        audio = json.load(response)["audioContent"]
+    wav.write_bytes(base64.b64decode(audio))
+
+
 async def download(key, voice, rate, text):
+    wav = CACHE / f"{key}.wav"
+    if wav.exists():
+        return wav
+    CACHE.mkdir(exist_ok=True)
+    if "Chirp3-HD" in voice:
+        # Now and then a Chirp voice returns near silence for a very short text
+        # (like "Oui." or "Sì."). Ask again, and if that keeps happening, let a
+        # similar voice say it.
+        name = voice.rsplit("-", 1)[1]
+        gender = "m" if name in CHIRP_STAND_INS["m"] else "f"
+        voices = [voice] * 10 + [
+            voice.replace(name, other) for other in CHIRP_STAND_INS[gender] if other != name for _ in range(5)
+        ]
+        for attempt, speaker in enumerate(voices):
+            try:
+                await asyncio.to_thread(google_tts, speaker, rate, text, wav)
+                if max_volume(wav) > -30:
+                    if speaker != voice:
+                        print(f"\n  ({speaker} instead of {voice} for {text!r})", end=" ")
+                    return wav
+                wav.unlink()
+                error = RuntimeError("the voice returned silence")
+            except Exception as e:
+                error = e
+            if attempt == len(voices) - 1:
+                raise RuntimeError(f"TTS failed for {voice}: {text!r}") from error
+            await asyncio.sleep(min(2 ** attempt, 4))
+
     import edge_tts
     import edge_tts.communicate
 
