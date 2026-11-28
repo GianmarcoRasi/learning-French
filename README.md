@@ -12,8 +12,9 @@ A French course for Italian and English speakers, to learn to speak and write Fr
 4. **Ma journée** — numbers 21–69, telling the time, days of the week, reflexive verbs, the verb *faire*
 5. **En ville** — numbers 70–100, places in town, the verb *aller*, *au* / *à la*, the near future, asking the way
 
-Each lesson comes in three versions: French only, with the Italian translation, and with the
-English translation. The markdown files are in [`lessons/`](lessons).
+Each lesson is written in three versions: with the Italian translation, with the English
+translation, and French only. On the website they are one page per lesson, where you choose
+the translation; the markdown files are in [`lessons/`](lessons).
 
 ## Stories
 
@@ -43,7 +44,11 @@ On each lesson page:
 
 - **The index** (*Sommaire*) lists the sections and highlights the one you are reading. On a wide
   screen it stays at the left of the text; on a phone, the **☰** button opens it.
-- **▶ next to a heading** plays the track of that section, in the player of the top bar, where
+- **The translation** is chosen with the small **IT** / **EN** / **FR** button: Italian, English,
+  or French only. The button at the right of a heading changes the translation of that section
+  (and of its subsections), in the text and in its track; the one in the top bar, or on the
+  title, changes it for the whole lesson, and is remembered for the next lessons.
+- **▶ next to a heading** plays the track of that section, in the translation shown, in the player of the top bar, where
   you can move in the track. Tap it again to pause.
 - **The texts to listen to** (dialogues, stories) are folded, so you can listen before reading:
   tap *Le texte* to open them.
@@ -65,6 +70,11 @@ To build it locally:
 pip install -r requirements.txt
 python tools/build_site.py      # writes _site/
 ```
+
+The site puts the three versions of a lesson on one page, section by section, so the versions
+must keep the same headings (and the same tracks): the build stops if they differ. The old
+addresses of each version (`lessons/<version>/<lesson>.html`) still work: they open the lesson
+page with that translation chosen.
 
 ## How each lesson works
 

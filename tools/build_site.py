@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """Build the lessons website, to read and listen to the lessons on a phone.
 
-Every lesson in lessons/french-only/, lessons/french-italian/ and
-lessons/french-english/ becomes an HTML page, with an index of its sections on the
-side, and each 🎧 link to a track becomes a small play button at the left of the
-heading above it. The texts of the listening exercises are folded, to listen
-before reading.
-The audio files are copied next to the pages, with the same relative paths
-as in the repository, so the links in the lessons keep working.
+Each lesson is written in three versions (lessons/french-italian/,
+lessons/french-english/ and lessons/french-only/), with the same headings and
+the same tracks. The site makes a single page of each lesson, with the three
+versions of every section side by side: the button at the right of each heading
+chooses the translation of that section (Italian, English, or French only), and
+the one in the top bar, or on the title, chooses it for the whole lesson (and is
+remembered). The page has an index of its sections on the side, and each 🎧 link
+to a track becomes a small play button at the left of the heading above it,
+which plays the track of the translation shown. The texts of the listening
+exercises are folded, to listen before reading.
+The audio files are copied with the same relative paths as in the repository.
+The old addresses of the versions (lessons/<version>/<lesson>.html) redirect to
+the lesson page, with that translation chosen.
 
 The site is published on GitHub Pages by .github/workflows/pages.yml.
 
@@ -26,12 +32,16 @@ from pathlib import Path
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent.parent
-# (folder, link on the home page, link in the bar of the lesson pages)
+# (folder, code, short label on the buttons, name in the list of the button)
 VERSIONS = [
-    ("french-only", "Seulement en français", "Français"),
-    ("french-italian", "Con l'italiano", "Italiano"),
-    ("french-english", "With English", "English"),
+    ("french-italian", "it", "IT", "Italiano"),
+    ("french-english", "en", "EN", "English"),
+    ("french-only", "fr", "FR", "Seulement en français"),
 ]
+CODE = {version: code for version, code, _, _ in VERSIONS}
+# The translation shown before the reader chooses one: English, or Italian when
+# the browser speaks Italian (set by HEAD_SCRIPT).
+DEFAULT = "en"
 
 # The stories: lessons/<version>/histoire-<genre>-<title>.md, listed on the home
 # page after lesson STORIES_AFTER, by genre, in this order.
@@ -61,10 +71,13 @@ SUPPORT = {
 
 # A paragraph that is only a 🎧 link to a track, as written in the lessons.
 AUDIO_LINK = re.compile(r'<p>🎧 <a href="([^"]+\.mp3)">([^<]+)</a></p>')
-LESSON_LINK = re.compile(r'href="([^":]+)\.md"')
+# A link to a lesson: ../<version>/<lesson>.md, or <lesson>.md.
+LESSON_LINK = re.compile(r'href="(?:\.\./([a-z-]+)/)?([^":/]+)\.md"')
 HEADING = re.compile(r"<h([1-4])>(.*?)</h\1>", re.S)
+# A heading with its translation, as the page is cut into sections at each one.
+HEADING_START = re.compile(r"<h([1-4])[ >]")
 # A heading followed by the 🎧 link of its track.
-HEADING_AUDIO = re.compile(r'<h([1-4]) id="([^"]+)">((?:(?!</h[1-4]>).)*)</h\1>\s*<p>🎧 <a href="([^"]+\.mp3)">[^<]+</a></p>', re.S)
+HEADING_AUDIO = re.compile(r'<h([1-4])>((?:(?!</h[1-4]>).)*)</h\1>\s*<p>🎧 <a href="([^"]+\.mp3)">[^<]+</a></p>', re.S)
 # A listen block: its heading and track, then the text, folded.
 LISTEN_BLOCK = re.compile(
     r'(<!--\s*audio:listen\b.*?-->\s*<h[1-4]>.*?</h[1-4]>\s*(?:<p>🎧 .*?</p>)?)(.*?)(<!--\s*/audio\s*-->)', re.S
@@ -191,6 +204,43 @@ h1 .play { margin-top: 0.12em; }
 .lessons a { display: inline-block; margin: 4px 16px 4px 0; }
 .note { color: var(--muted); font-size: 15px; }
 .support { margin-top: 3em; text-align: center; font-size: 15px; color: var(--muted); }
+.seg { scroll-margin-top: calc(var(--bar-h, 56px) + 12px); }
+/* Each section holds its three versions; only the chosen one is shown. */
+.seg > .v { display: none; }
+html[data-lang="it"] .seg:not([data-show]) > .v[data-lang="it"],
+html[data-lang="en"] .seg:not([data-show]) > .v[data-lang="en"],
+html[data-lang="fr"] .seg:not([data-show]) > .v[data-lang="fr"],
+.seg[data-show="it"] > .v[data-lang="it"],
+.seg[data-show="en"] > .v[data-lang="en"],
+.seg[data-show="fr"] > .v[data-lang="fr"] { display: block; }
+.hd { display: flex; gap: 10px; align-items: flex-start; }
+.hd .h-text { flex: 1; min-width: 0; }
+.lang-btn {
+  flex: none; cursor: pointer; font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: 0.03em; color: var(--muted); background: var(--card);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 8px 6px 10px; margin-top: 0.1em;
+  white-space: nowrap;
+}
+h1 .lang-btn { margin-top: 0.2em; }
+.lang-btn::after { content: " ▾"; font-size: 10px; }
+.lang-btn:hover, .lang-btn[aria-expanded="true"] { color: var(--accent); border-color: var(--accent); }
+.lang-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bar .lang-btn { font-size: 13px; padding: 5px 8px 5px 10px; margin: 0; border-radius: 8px; color: var(--fg); }
+.lang-menu {
+  position: fixed; z-index: 5; margin: 0; padding: 4px; list-style: none; min-width: 210px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18); font-size: 15px; line-height: 1.3;
+}
+.lang-menu[hidden] { display: none; }
+.lang-menu .scope { padding: 6px 10px 4px; color: var(--muted); font-size: 12px; }
+.lang-menu li[role="option"] {
+  display: flex; gap: 10px; padding: 8px 10px; border-radius: 6px; cursor: pointer;
+}
+.lang-menu li[role="option"] b { width: 22px; color: var(--muted); font-size: 12px; padding-top: 2px; }
+.lang-menu li[role="option"]:hover, .lang-menu li.focus { background: var(--bg); }
+.lang-menu li[aria-selected="true"] { color: var(--accent); }
+.lang-menu li[aria-selected="true"]::after { content: "✓"; margin-left: auto; }
+.lessons a.title { display: block; text-decoration: none; margin: 0; }
 """
 
 # The index on the side lists the sections (h2) and subsections (h3) of the
@@ -281,27 +331,194 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
   spy();
 })();
 
+// The translation shown in a section: its own choice, or the one of the page.
+const root = document.documentElement;
+function shownLang(seg) { return seg.dataset.show || root.dataset.lang; }
+
+// The translation buttons. The one at the right of a heading chooses the
+// translation of that section and of its subsections; the one of the title and
+// the one of the top bar choose it for the whole lesson, and it is remembered.
 (() => {
-  const buttons = [...document.querySelectorAll('main .play')];
+  const LANGS = {
+    it: ['IT', 'Italiano', 'Questa sezione', 'Tutta la lezione'],
+    en: ['EN', 'English', 'This section', 'The whole lesson'],
+    fr: ['FR', 'Seulement en français', '', ''],
+  };
+  const segs = [...document.querySelectorAll('main .seg')];
+  const barButton = document.getElementById('lang');
+  const menu = document.createElement('ul');
+  menu.className = 'lang-menu';
+  menu.setAttribute('role', 'listbox');
+  menu.hidden = true;
+  document.body.append(menu);
+  let opener = null;
+
+  function isGlobal(btn) {
+    const seg = btn.closest('.seg');
+    return !seg || seg.dataset.level === '1';
+  }
+  // A section and its subsections.
+  function scope(seg) {
+    const level = +seg.dataset.level, out = [seg];
+    for (let i = segs.indexOf(seg) + 1; i < segs.length && +segs[i].dataset.level > level; i++) out.push(segs[i]);
+    return out;
+  }
+  function labelBar() {
+    if (!barButton) return;
+    const l = LANGS[root.dataset.lang];
+    barButton.textContent = l[0];
+    barButton.setAttribute('aria-label', 'Traduction : ' + l[1]);
+  }
+
+  function setLang(lang, seg) {
+    // Keep the section being read where it is on the screen.
+    const top = bar.offsetHeight;
+    const anchor = seg || segs.find(s => s.getBoundingClientRect().bottom > top + 1);
+    const before = anchor ? anchor.getBoundingClientRect().top : 0;
+    let changed;
+    if (!seg) {
+      root.dataset.lang = lang;
+      try {
+        localStorage.setItem('lang', lang);
+        if (lang !== 'fr') localStorage.setItem('translation', lang);
+      } catch (e) {}
+      segs.forEach(s => delete s.dataset.show);
+      changed = segs;
+      labelBar();
+    } else {
+      changed = scope(seg);
+      changed.forEach(s => {
+        if (lang === root.dataset.lang) delete s.dataset.show;
+        else s.dataset.show = lang;
+      });
+    }
+    if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+    document.dispatchEvent(new CustomEvent('langchange', { detail: changed }));
+  }
+
+  function options() { return [...menu.querySelectorAll('[role="option"]')]; }
+
+  function open(btn) {
+    opener = btn;
+    const seg = btn.closest('.seg');
+    const global = isGlobal(btn);
+    const current = global ? root.dataset.lang : shownLang(seg);
+    const page = LANGS[root.dataset.lang];
+    const label = global ? ['Toute la leçon', page[3]] : ['Cette section', page[2]];
+    menu.innerHTML = `<li class="scope" role="presentation">${label[0]}${label[1] ? ` (<em>${label[1]}</em>)` : ''}</li>` +
+      Object.entries(LANGS).map(([k, l]) =>
+        `<li role="option" tabindex="-1" data-lang="${k}" aria-selected="${k === current}"><b>${l[0]}</b><span>${l[1]}</span></li>`
+      ).join('');
+    menu.hidden = false;
+    const r = btn.getBoundingClientRect();
+    const w = menu.offsetWidth, h = menu.offsetHeight;
+    menu.style.left = Math.max(8, Math.min(r.right - w, innerWidth - w - 8)) + 'px';
+    menu.style.top = (r.bottom + 6 + h > innerHeight && r.top - 6 - h > 0 ? r.top - 6 - h : r.bottom + 6) + 'px';
+    btn.setAttribute('aria-expanded', 'true');
+    const opts = options();
+    (opts.find(o => o.dataset.lang === current) || opts[0]).focus({ preventScroll: true });
+  }
+
+  function close(focusBack) {
+    if (!opener) return;
+    menu.hidden = true;
+    opener.setAttribute('aria-expanded', 'false');
+    if (focusBack) opener.focus({ preventScroll: true });
+    opener = null;
+  }
+
+  function choose(lang) {
+    const btn = opener, seg = btn.closest('.seg'), global = isGlobal(btn);
+    close(false);
+    setLang(lang, global ? null : seg);
+    // The button that was pressed is now hidden with its version: focus the new one.
+    const next = btn === barButton ? barButton
+      : seg.querySelector(`:scope > .v[data-lang="${shownLang(seg)}"] .lang-btn`);
+    if (next) next.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.lang-btn');
+    if (btn) {
+      const again = btn === opener;
+      close(false);
+      if (!again) open(btn);
+      return;
+    }
+    const option = e.target.closest('.lang-menu [role="option"]');
+    if (option) { choose(option.dataset.lang); return; }
+    if (opener && !menu.contains(e.target)) close(false);
+    const link = e.target.closest('a[data-set-lang]');
+    if (link) {
+      e.preventDefault();
+      let lang = link.dataset.setLang;
+      if (lang === 'tr') {
+        try { lang = localStorage.getItem('translation'); } catch (e) {}
+        if (!/^(it|en)$/.test(lang || '')) lang = /^it\b/i.test(navigator.language || '') ? 'it' : 'en';
+      }
+      setLang(lang, null);
+    }
+  });
+  menu.addEventListener('keydown', e => {
+    const opts = options(), i = opts.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      opts[(i + (e.key === 'ArrowDown' ? 1 : opts.length - 1)) % opts.length].focus({ preventScroll: true });
+    } else if (e.key === 'Home' || e.key === 'End') {
+      e.preventDefault();
+      opts[e.key === 'Home' ? 0 : opts.length - 1].focus({ preventScroll: true });
+    } else if ((e.key === 'Enter' || e.key === ' ') && i >= 0) {
+      e.preventDefault();
+      choose(opts[i].dataset.lang);
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      close(true);
+    } else if (e.key === 'Tab') {
+      close(true);
+    }
+  });
+  addEventListener('resize', () => close(false));
+  addEventListener('scroll', () => { if (opener && !menu.contains(document.activeElement)) close(false); }, { passive: true });
+  labelBar();
+})();
+
+(() => {
   const all = document.getElementById('all');
   const now = document.getElementById('now');
   const nowTitle = document.getElementById('now-title');
-  if (!buttons.length) { all.hidden = true; return; }
+  // A track: the n-th play button of a section, in each of its versions.
+  const tracks = [];
+  document.querySelectorAll('main .seg').forEach(seg => {
+    const versions = [...seg.querySelectorAll(':scope > .v')];
+    const n = Math.max(0, ...versions.map(v => v.querySelectorAll('.play').length));
+    for (let k = 0; k < n; k++) {
+      tracks.push({ seg, k, buttons: versions.map(v => v.querySelectorAll('.play')[k]).filter(Boolean) });
+    }
+  });
+  if (!tracks.length) { all.hidden = true; return; }
   const BACK = 3;  // seconds replayed when resuming
   const key = 'position:' + location.pathname;
   let index = -1;      // the track loaded in the player
+  let loaded = '';     // its file: the version of the track shown when it started
   let single = false;  // playing one section only, not the whole lesson
-  // Each track is named after the heading of its section.
-  const heads = buttons.map(b => b.closest('.has-play'));
-  const names = heads.map(h => h.querySelector('.h-text').textContent.trim());
+
+  // The button of a track in the version shown, its file and its name (the heading).
+  function button(i) {
+    const t = tracks[i];
+    const v = t.seg.querySelector(`:scope > .v[data-lang="${shownLang(t.seg)}"]`);
+    return (v && v.querySelectorAll('.play')[t.k]) || t.buttons[0];
+  }
+  function src(i) { return button(i).dataset.src; }
+  function nameOf(b) { return b.closest('.has-play').querySelector('.h-text').textContent.trim(); }
+  function name(i) { return nameOf(button(i)); }
 
   function save(i, t) {
-    try { localStorage.setItem(key, JSON.stringify({ i, t })); } catch (e) {}
+    try { localStorage.setItem(key, JSON.stringify({ i, t, src: loaded })); } catch (e) {}
   }
   function saved() {
     try {
       const p = JSON.parse(localStorage.getItem(key));
-      if (p && buttons[p.i]) return p;
+      if (p && tracks[p.i]) return p;
     } catch (e) {}
     return null;
   }
@@ -316,30 +533,31 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
     const i = playing || !p ? index : p.i;
     now.hidden = i < 0;
     player.hidden = index < 0;
-    if (i >= 0) nowTitle.textContent = (i + 1) + '/' + buttons.length + ' · ' + names[i];
-    buttons.forEach((b, k) => {
-      const on = playing && k === index;
+    if (i >= 0) nowTitle.textContent = (i + 1) + '/' + tracks.length + ' · ' + name(i);
+    tracks.forEach((t, k) => t.buttons.forEach(b => {
+      const on = playing && k === index && b.dataset.src === loaded;
       b.classList.toggle('on', on);
-      b.setAttribute('aria-label', (on ? 'Pause : ' : 'Écouter : ') + names[k]);
-    });
-    const id = playing && index >= 0 ? heads[index].id : null;
+      b.setAttribute('aria-label', (on ? 'Pause : ' : 'Écouter : ') + nameOf(b));
+    }));
+    const id = playing && index >= 0 ? tracks[index].seg.id : null;
     tocLinks.forEach(a => a.classList.toggle('playing', a.hash === '#' + id));
   }
 
   function progress(i, value) {
-    buttons[i].style.setProperty('--p', value);
+    tracks[i].buttons.forEach(b => b.style.setProperty('--p', b.dataset.src === loaded ? value : 0));
   }
 
   function show(i) {
-    if (!document.hidden) heads[i].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!document.hidden) tracks[i].seg.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function play(i, t, one) {
     single = one;
-    if (i !== index || player.error) {
+    if (i !== index || loaded !== src(i) || player.error) {
       if (index >= 0) progress(index, 0);
       index = i;
-      player.src = buttons[i].dataset.src;
+      loaded = src(i);
+      player.src = loaded;
     }
     // play() first, while still in the tap that asked for it.
     player.play().catch(update);
@@ -349,7 +567,7 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
     }
     if ('mediaSession' in navigator) {
       navigator.mediaSession.metadata = new MediaMetadata({
-        title: names[i], artist: document.title, album: 'Apprendre le français',
+        title: name(i), artist: document.title, album: 'Apprendre le français',
       });
     }
     if (!one) show(i);
@@ -358,7 +576,9 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
 
   function resume() {
     const p = saved() || { i: 0, t: 0 };
-    play(p.i, Math.max(0, p.t - BACK), false);
+    // The position is kept only in the same version of the track.
+    const same = !p.src || p.src === src(p.i);
+    play(p.i, same ? Math.max(0, p.t - BACK) : 0, false);
   }
 
   all.addEventListener('click', () => {
@@ -367,11 +587,20 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
   });
   document.getElementById('restart').addEventListener('click', () => play(0, 0, false));
 
-  buttons.forEach((b, i) => b.addEventListener('click', () => {
-    if (i !== index) play(i, 0, true);
+  tracks.forEach((t, i) => t.buttons.forEach(b => b.addEventListener('click', () => {
+    if (i !== index || loaded !== b.dataset.src) play(i, 0, true);
     else if (!player.paused) player.pause();
     else player.play().catch(update);
-  }));
+  })));
+
+  // Another translation chosen for the section playing: go on in that version.
+  document.addEventListener('langchange', e => {
+    if (index >= 0 && e.detail.includes(tracks[index].seg) && loaded !== src(index)) {
+      if (!player.paused) play(index, 0, single);
+      else { progress(index, 0); index = -1; }
+    }
+    update();
+  });
 
   player.addEventListener('timeupdate', () => {
     if (index < 0 || !(player.currentTime > 0)) return;
@@ -379,13 +608,14 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
     if (player.duration) progress(index, (100 * player.currentTime / player.duration).toFixed(1));
   });
   player.addEventListener('ended', () => {
-    if (!single && index + 1 < buttons.length) {
+    if (!single && index + 1 < tracks.length) {
       play(index + 1, 0, false);
       return;
     }
-    if (index + 1 < buttons.length) save(index + 1, 0);
-    else forget();
     progress(index, 0);
+    loaded = '';
+    if (index + 1 < tracks.length) save(index + 1, 0);
+    else forget();
     index = -1;
     update();
   });
@@ -403,7 +633,7 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
     on('play', () => { if (index >= 0) player.play(); else resume(); });
     on('pause', () => player.pause());
     on('previoustrack', () => play(Math.max(0, index - 1), 0, false));
-    on('nexttrack', () => { if (index + 1 < buttons.length) play(index + 1, 0, false); });
+    on('nexttrack', () => { if (index + 1 < tracks.length) play(index + 1, 0, false); });
     on('seekbackward', () => { player.currentTime = Math.max(0, player.currentTime - 10); });
     on('seekforward', () => { player.currentTime += 10; });
   }
@@ -413,9 +643,32 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
 """
 
 
-def page(title, body, home, bar="", script=""):
+# Before the page is drawn: the translation chosen (in the address, as the old
+# pages of the versions send it, or remembered), so that the page does not
+# change under the reader's eyes.
+HEAD_SCRIPT = """
+(function () {
+  var l = null, ok = /^(it|en|fr)$/;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (ok.test(q || '')) {
+      l = q;
+      localStorage.setItem('lang', q);
+      if (q !== 'fr') localStorage.setItem('translation', q);
+      history.replaceState(null, '', location.pathname + location.hash);
+    } else {
+      l = localStorage.getItem('lang');
+    }
+  } catch (e) {}
+  if (!ok.test(l || '')) l = /^it\\b/i.test(navigator.language || '') ? 'it' : '%s';
+  document.documentElement.dataset.lang = l;
+})();
+""" % DEFAULT
+
+
+def page(title, body, home, bar="", script="", head=""):
     return f"""<!doctype html>
-<html lang="fr">
+<html lang="fr" data-lang="{DEFAULT}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -426,6 +679,7 @@ def page(title, body, home, bar="", script=""):
 <link rel="manifest" href="{home}manifest.webmanifest">
 <title>{html.escape(title)}</title>
 <style>{STYLE}</style>
+{head}
 </head>
 <body>
 {bar}
@@ -458,6 +712,7 @@ def slug(text, used):
 def plain_heading(inner):
     """The text of a heading, without its translation: for the index."""
     inner = re.sub(r"<!--.*?-->", "", inner, flags=re.S)
+    inner = re.sub(r'<button class="lang-btn".*?</button>', "", inner, flags=re.S)
     inner = re.sub(r"\s*\(<em>.*?</em>\)", "", inner, flags=re.S)
     return html.unescape(re.sub(r"<[^>]+>", "", inner)).strip()
 
@@ -467,34 +722,90 @@ def play_button(src, inner):
             f'<span class="h-text">{inner}</span>')
 
 
-def render_lesson(md, text, version):
-    """The lesson as HTML, and the index of its sections."""
+def lang_button(version):
+    _, code, short, name = next(v for v in VERSIONS if v[0] == version)
+    return (f'<button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false"'
+            f' aria-label="Traduction : {name}">{short}</button>')
+
+
+def render_version(md, text, version, stem):
+    """One version of the lesson as HTML, cut into sections, one per heading:
+    a list of (heading level, or 0 for the text before the first heading, HTML)."""
     body = md.render(text)
+    # The pages are in lessons/, the tracks in audio/<version>/.
+    body = body.replace('href="../../audio/', 'href="../audio/')
     # The texts of the listening exercises, folded: listen first, then read.
     body = LISTEN_BLOCK.sub(
         lambda m: f'{m.group(1)}\n<details class="text"><summary>{TEXT_LABEL[version]}</summary>\n'
         f'{m.group(2).strip()}\n</details>\n{m.group(3)}',
         body,
     )
-    # An id on each heading, for the index.
-    used, toc = set(), []
-
-    def add_id(m):
-        level, inner = int(m.group(1)), m.group(2)
-        name = slug(plain_heading(inner), used)
-        if level in (2, 3):
-            toc.append((level, name, plain_heading(inner)))
-        return f'<h{level} id="{name}">{inner}</h{level}>'
-
-    body = HEADING.sub(add_id, body)
-    # The track of a section: a play button at the left of its heading.
+    button = lang_button(version)
+    # The track of a section: a play button at the left of its heading, and
+    # the translation button at the right of every heading.
     body = HEADING_AUDIO.sub(
-        lambda m: f'<h{m.group(1)} id="{m.group(2)}" class="has-play">'
-        f'{play_button(m.group(4), m.group(3))}</h{m.group(1)}>',
+        lambda m: f'<h{m.group(1)} class="hd has-play">'
+        f'{play_button(m.group(3), m.group(2))}{button}</h{m.group(1)}>',
+        body,
+    )
+    body = HEADING.sub(
+        lambda m: f'<h{m.group(1)} class="hd"><span class="h-text">{m.group(2)}</span>{button}</h{m.group(1)}>',
         body,
     )
     body = AUDIO_LINK.sub(lambda m: f'<p class="has-play">{play_button(m.group(1), m.group(2))}</p>', body)
-    return LESSON_LINK.sub(r'href="\1.html"', body), toc
+
+    # A link to another version of this lesson chooses that translation for the
+    # page; a link to another lesson goes to its page.
+    def link(m):
+        other, name = m.group(1), m.group(2)
+        if name == stem and other in CODE:
+            # From the French-only version: back to the translation read before.
+            code = "tr" if version == "french-only" and other != version else CODE[other]
+            return f'href="?lang={CODE[other]}" data-set-lang="{code}"'
+        return f'href="{name}.html"'
+
+    body = LESSON_LINK.sub(link, body)
+    starts = [m.start() for m in HEADING_START.finditer(body)]
+    parts = [body[a:b] for a, b in zip([0] + starts, starts + [len(body)])]
+    sections = [(0, parts[0])] + [(int(p[2]), p) for p in parts[1:]]
+    for _, part in sections:
+        if part.count("<details") != part.count("</details>"):
+            raise SystemExit(f"{version}/{stem}: a heading inside a folded box")
+    return sections
+
+
+def render_lesson(md, stem):
+    """The lesson as HTML, with the versions of each section side by side, and
+    the index of its sections."""
+    versions = {}
+    for version, _, _, _ in VERSIONS:
+        path = ROOT / "lessons" / version / f"{stem}.md"
+        if path.exists():
+            versions[version] = render_version(md, path.read_text(encoding="utf-8"), version, stem)
+    shapes = {version: [level for level, _ in sections] for version, sections in versions.items()}
+    first = next(iter(versions))
+    for version, shape in shapes.items():
+        if shape != shapes[first]:
+            raise SystemExit(f"{stem}: the headings of {version} differ from those of {first}")
+
+    used, toc, out = set(), [], []
+    for i, level in enumerate(shapes[first]):
+        inner = ""
+        attrs = f' data-level="{level}"'
+        if level:
+            heading = HEADING_START.sub("", versions[first][i][1].split("</h", 1)[0], count=1)
+            label = plain_heading(heading.split(">", 1)[-1])
+            name = slug(label, used)
+            attrs = f' id="{name}"' + attrs
+            if level in (2, 3):
+                toc.append((level, name, label))
+        for version, sections in versions.items():
+            content = sections[i][1].strip()
+            if content:
+                inner += f'<div class="v" data-lang="{CODE[version]}">\n{content}\n</div>\n'
+        if inner:
+            out.append(f'<div class="seg"{attrs}>\n{inner}</div>')
+    return "\n".join(out), toc
 
 
 def toc_html(toc):
@@ -525,6 +836,23 @@ def toc_html(toc):
     )
 
 
+def redirect(target):
+    """A page that sends to another address (the old pages of the versions)."""
+    return f"""<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={target}">
+<link rel="canonical" href="{target.split('?')[0]}">
+<title>Apprendre le français</title>
+<script>location.replace({target!r} + location.hash);</script>
+</head>
+<body><p><a href="{target}">{target}</a></p></body>
+</html>
+"""
+
+
 def build(out):
     if out.exists():
         shutil.rmtree(out)
@@ -532,52 +860,53 @@ def build(out):
 
     md = MarkdownIt("commonmark", {"typographer": False}).enable("table")
     lessons = {}
-    for version, _, _ in VERSIONS:
+    for version, _, _, _ in VERSIONS:
         for path in sorted((ROOT / "lessons" / version).glob("*.md")):
-            text = path.read_text(encoding="utf-8")
-            title = lesson_title(text)
+            title = lesson_title(path.read_text(encoding="utf-8"))
             # The plain-text title, for the browser tab and the lesson list.
-            plain = re.sub(r"[*_]", "", title)
-            lessons.setdefault(path.stem, {})[version] = plain
+            lessons.setdefault(path.stem, {})[version] = re.sub(r"[*_]", "", title)
+            # The old address of this version goes to the lesson page.
+            old = out / "lessons" / version / f"{path.stem}.html"
+            old.parent.mkdir(parents=True, exist_ok=True)
+            old.write_text(redirect(f"../{path.stem}.html?lang={CODE[version]}"), encoding="utf-8")
 
-            others = "".join(
-                f'<a href="../{other}/{path.stem}.html">{label}</a>'
-                for other, _, label in VERSIONS
-                if other != version and (ROOT / "lessons" / other / path.name).exists()
-            )
-            bar = (
-                '<nav class="bar"><div>'
-                '<button id="toc-open" type="button" aria-label="Sommaire"'
-                ' aria-controls="toc" aria-expanded="false">☰</button>'
-                '<a href="../../index.html">← Leçons</a>'
-                '<span class="grow"></span>'
-                f"{others}"
-                '<button id="all" type="button">▶ Tout</button>'
-                '<button id="speed" type="button" aria-label="Vitesse">1×</button>'
-                "</div>"
-                '<div class="now" id="now" hidden>'
-                '<span id="now-title" class="grow"></span>'
-                '<button id="restart" type="button">⏮ Début</button>'
-                '<audio id="player" controls preload="auto" hidden></audio>'
-                "</div></nav>"
-            )
-            content, toc = render_lesson(md, text, version)
-            body = content + SUPPORT[version]
-            bar += toc_html(toc)
-            target = out / "lessons" / version / f"{path.stem}.html"
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(page(plain, body, "../../", bar, f"<script>{SCRIPT}</script>"), encoding="utf-8")
+    bar = (
+        '<nav class="bar"><div>'
+        '<button id="toc-open" type="button" aria-label="Sommaire"'
+        ' aria-controls="toc" aria-expanded="false">☰</button>'
+        '<a href="../index.html">← Leçons</a>'
+        '<span class="grow"></span>'
+        '<button id="lang" class="lang-btn" type="button" aria-haspopup="listbox"'
+        ' aria-expanded="false" aria-label="Traduction">EN</button>'
+        '<button id="all" type="button">▶ Tout</button>'
+        '<button id="speed" type="button" aria-label="Vitesse">1×</button>'
+        "</div>"
+        '<div class="now" id="now" hidden>'
+        '<span id="now-title" class="grow"></span>'
+        '<button id="restart" type="button">⏮ Début</button>'
+        '<audio id="player" controls preload="auto" hidden></audio>'
+        "</div></nav>"
+    )
+    support = "".join(
+        f'<div class="v" data-lang="{CODE[version]}">{SUPPORT[version]}</div>' for version, _, _, _ in VERSIONS
+    )
+    for stem, titles in lessons.items():
+        content, toc = render_lesson(md, stem)
+        body = content + f'\n<div class="seg" data-level="0">{support}</div>'
+        # The French title, without the translation, for the browser tab.
+        title = re.sub(r"\s*\(.*\)$", "", titles.get("french-only") or next(iter(titles.values())))
+        target = out / "lessons" / f"{stem}.html"
+        target.write_text(
+            page(title, body, "../", bar + toc_html(toc), f"<script>{SCRIPT}</script>",
+                 f"<script>{HEAD_SCRIPT}</script>"),
+            encoding="utf-8",
+        )
 
     def item(stem, titles):
         # The French title, without the translation, which differs in each version.
         name = re.sub(r"\s*\(.*\)$", "", titles.get("french-only") or next(iter(titles.values())))
         name = re.sub(r"^Histoire .*? — ", "", name)   # the genre is in the heading
-        links = "".join(
-            f'<a href="lessons/{version}/{stem}.html">{label}</a>'
-            for version, label, _ in VERSIONS
-            if version in titles
-        )
-        return f'<li><span class="title">{html.escape(name)}</span>{links}</li>'
+        return f'<li><a class="title" href="lessons/{stem}.html">{html.escape(name)}</a></li>'
 
     lessons_html = [item(stem, titles) for stem, titles in sorted(lessons.items())
                     if not stem.startswith("histoire-")]
@@ -602,6 +931,9 @@ def build(out):
         '<p class="note">Un cours de français pour les italiens et les anglophones. '
         "(<em>Un corso di francese per italiani.</em>) "
         "(<em>A French course for English speakers.</em>)</p>"
+        '<p class="note">Dans chaque leçon, le bouton <b>IT</b> / <b>EN</b> / <b>FR</b> choisit la traduction. '
+        "(<em>In ogni lezione, il pulsante sceglie la traduzione: italiano, inglese, o solo francese.</em>) "
+        "(<em>In each lesson, the button chooses the translation: Italian, English, or French only.</em>)</p>"
         f'<h2>Leçons</h2><ul class="lessons">{"".join(lessons_html[:split])}</ul>'
         + stories_html
         + (f'<h2>Suite des leçons</h2><ul class="lessons">{"".join(lessons_html[split:])}</ul>'
