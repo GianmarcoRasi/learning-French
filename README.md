@@ -123,8 +123,12 @@ Only in the French-only version.
 The tracks live in [`audio/french-italian/`](audio/french-italian) and
 [`audio/french-english/`](audio/french-english), one folder per lesson, and in
 [`audio/french-only/`](audio/french-only) for the French-only version. They are generated from the
-lesson text by [`tools/make_audio.py`](tools/make_audio.py) with Microsoft's neural voices
-(through [edge-tts](https://github.com/rany2/edge-tts)), so they follow the lesson whenever it changes.
+lesson text by [`tools/make_audio.py`](tools/make_audio.py) with Google's Chirp 3 HD voices
+(Cloud Text-to-Speech), so they follow the lesson whenever it changes. Set `GOOGLE_TTS_API_KEY`
+to a key with the Text-to-Speech API enabled (the first million characters each month are free;
+a full rebuild reads about 170,000). Only new or changed sentences are sent again, thanks to the
+cache in `.audio-cache/`. Voices without `Chirp3-HD` in their name fall back to the free
+Microsoft voices of [edge-tts](https://github.com/rany2/edge-tts).
 Behind a proxy with its own certificate (as in the Claude cloud sessions), set `SSL_CERT_FILE` to it.
 
 The parts to read aloud are marked in the markdown with HTML comments, invisible when
