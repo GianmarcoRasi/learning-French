@@ -100,6 +100,13 @@ Morel va dans la boutique, à côté de la porte. (*Morel goes into the shop, ne
 6. Dans la boutique, il y a cinq copies du tableau. (*In the shop there are five copies of the painting.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, le lundi, le musée est fermé · 3. faux, elles ne sont pas cassées · 4. vrai · 5. faux, trois personnes connaissent le code · 6. vrai
+
+</details>
+
 <!-- audio:listen 03-chapitre-2 | Narration=m; Morel=f; Duval=m; Lambert=f; Léo=m -->
 ### Chapitre 2 — Trois personnes, trois histoires (*Chapter 2 — Three people, three stories*)
 
@@ -137,6 +144,18 @@ Enfin, Léo arrive. (*Finally, Léo arrives.*) Il a vingt-cinq ans, des cheveux 
 6. Selon Léo, qu'est-ce qu'il y a dans le ciel ? (*According to Léo, what is in the sky?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Il va au cinéma, à côté de la gare.
+2. On tourne à droite.
+3. Il pleut.
+4. Elle habite loin du musée, près de l'hôpital.
+5. Il voit un homme avec un grand sac.
+6. Il y a une grande lune, toute blanche.
+
+</details>
+
 <!-- audio:listen 04-chapitre-3 | Narration=m; Morel=f; Passante=f; Employé=m -->
 ### Chapitre 3 — Le chemin de la gare (*Chapter 3 — The way to the station*)
 
@@ -168,6 +187,13 @@ Morel sourit. (*Morel smiles.*) Pas de lune, pas de train, et la gare n'est pas 
 4. Le dimanche, le dernier train part à onze heures. (*On Sundays the last train leaves at eleven.*)
 5. Dimanche soir, il y a une grande lune. (*On Sunday evening there's a big moon.*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, elle tourne à gauche · 2. vrai · 3. vrai · 4. faux, il part à neuf heures et demie · 5. faux, il pleut et le ciel est tout noir
+
+</details>
 
 <!-- audio:listen 05-chapitre-4 | Narration=m; Morel=f; Lambert=f; Léo=m; Duval=m; Camille=f -->
 ### Chapitre 4 — La sixième copie (*Chapter 4 — The sixth copy*)
@@ -214,6 +240,18 @@ Elle regarde Léo. (*She looks at Léo.*)
 6. À ton avis, qui est Camille ? (*In your opinion, who is Camille?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Il y a six copies.
+2. Il est vieux et noir.
+3. Il met le tableau dans la boutique, avec ses copies.
+4. Parce qu'il pleut toute la nuit.
+5. Elle vient acheter une copie de « La Dame en bleu »… le vrai tableau !
+6. C'est une amie de Léo. Elle vient acheter le vrai tableau pour Léo.
+
+</details>
+
 ---
 
 <!-- audio:repeat 06-ecriture -->
@@ -233,31 +271,9 @@ Lis à voix haute ce que tu as écrit. (*Read out loud what you wrote.*)
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
+<summary><b>Solution</b></summary>
 
-**Chapitre 1 :** 1. vrai · 2. faux, le lundi, le musée est fermé · 3. faux, elles ne sont pas cassées · 4. vrai · 5. faux, trois personnes connaissent le code · 6. vrai
-
-**Chapitre 2 :**
-
-1. Il va au cinéma, à côté de la gare.
-2. On tourne à droite.
-3. Il pleut.
-4. Elle habite loin du musée, près de l'hôpital.
-5. Il voit un homme avec un grand sac.
-6. Il y a une grande lune, toute blanche.
-
-**Chapitre 3 :** 1. faux, elle tourne à gauche · 2. vrai · 3. vrai · 4. faux, il part à neuf heures et demie · 5. faux, il pleut et le ciel est tout noir
-
-**Chapitre 4 :**
-
-1. Il y a six copies.
-2. Il est vieux et noir.
-3. Il met le tableau dans la boutique, avec ses copies.
-4. Parce qu'il pleut toute la nuit.
-5. Elle vient acheter une copie de « La Dame en bleu »… le vrai tableau !
-6. C'est une amie de Léo. Elle vient acheter le vrai tableau pour Léo.
-
-**Après l'histoire — exemple** (*example*)
+**Exemple** (*example*)
 
 a) Lundi matin, le tableau « La Dame en bleu » n'est pas au musée. Trois personnes connaissent le code de l'alarme. Léo dit : « Je vois un homme avec un sac. » Mais il ment. L'inspectrice trouve le tableau dans la boutique, avec les copies de Léo.
 

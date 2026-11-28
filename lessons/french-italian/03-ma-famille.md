@@ -218,7 +218,7 @@ je parle · tu parles · il / elle parle · nous parlons · vous parlez · ils /
 
 🎧 [06-exercices.mp3](../../audio/french-italian/03-ma-famille/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Scrivi le risposte senza guardare il testo, poi controlla con le soluzioni alla fine.*)
+Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Scrivi le risposte senza guardare il testo, poi controlla con la soluzione, sotto ogni esercizio.*)
 
 ### Exercice 1 — Les possessifs (*Esercizio 1 — I possessivi*)
 
@@ -238,6 +238,15 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 3. Tom et ___ enfants. — il
 4. Tu habites avec ___ grand-mère ? — tu
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
+
+b) 1. ton · 2. son · 3. ses · 4. ta
+
+</details>
+
 ### Exercice 2 — Conjugue le verbe (*Esercizio 2 — Coniuga il verbo*)
 
 1. Je ___ français. — parler
@@ -246,6 +255,13 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 4. Vous ___ où ? — travailler
 5. Ils ___ le français. — étudier
 6. Elle ___ la télévision. — regarder
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
+
+</details>
 
 ### Exercice 3 — La forme négative (*Esercizio 3 — La forma negativa*)
 
@@ -258,6 +274,18 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 5. J'ai un frère.
 6. Elle a des enfants.
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Je ne parle pas anglais.
+2. Je n'habite pas à Paris.
+3. Il n'est pas italien.
+4. Nous n'aimons pas le thé.
+5. Je n'ai pas de frère.
+6. Elle n'a pas d'enfants.
+
+</details>
+
 ### Exercice 4 — Est-ce que… ? (*Esercizio 4 — Fare domande*)
 
 Écris les questions avec **est-ce que**. (*Scrivi le domande con **est-ce que**.*)<!-- it: Scrivi le domande con la forma interrogativa che hai imparato. -->
@@ -266,6 +294,16 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 2. Vous avez des enfants.
 3. Il travaille ici.
 4. Elles aiment le chocolat.
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Est-ce que tu habites à Rome ?
+2. Est-ce que vous avez des enfants ?
+3. Est-ce qu'il travaille ici ?
+4. Est-ce qu'elles aiment le chocolat ?
+
+</details>
 
 ### Exercice 5 — Traduis en français (*Esercizio 5 — Traduci in francese*)
 
@@ -276,45 +314,8 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 5. (*Non ho figli.*)
 6. (*Chi è? È mio fratello.*)
 
-### Exercice 6 — Écriture (*Esercizio 6 — Scrittura*)
-
-**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment. (*Presenta la tua famiglia in sei-otto frasi: come si chiamano, quanti anni hanno, dove abitano, dove lavorano, e cosa piace loro.*)
-
-**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas. (*Scrivi cinque cose che ti piacciono, e cinque cose che non ti piacciono.*)
-
-Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
-
-**Exercice 1**
-
-a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
-
-b) 1. ton · 2. son · 3. ses · 4. ta
-
-**Exercice 2**
-
-1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
-
-**Exercice 3**
-
-1. Je ne parle pas anglais.
-2. Je n'habite pas à Paris.
-3. Il n'est pas italien.
-4. Nous n'aimons pas le thé.
-5. Je n'ai pas de frère.
-6. Elle n'a pas d'enfants.
-
-**Exercice 4**
-
-1. Est-ce que tu habites à Rome ?
-2. Est-ce que vous avez des enfants ?
-3. Est-ce qu'il travaille ici ?
-4. Est-ce qu'elles aiment le chocolat ?
-
-**Exercice 5**
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
 1. Ma sœur étudie l'anglais.
 2. Je n'habite pas à Milan.
@@ -323,13 +324,28 @@ b) 1. ton · 2. son · 3. ses · 4. ta
 5. Je n'ai pas d'enfants.
 6. Qui est-ce ? — C'est mon frère.
 
-**Exercice 6 — exemple** (*esempio*)
+</details>
+
+### Exercice 6 — Écriture (*Esercizio 6 — Scrittura*)
+
+**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment. (*Presenta la tua famiglia in sei-otto frasi: come si chiamano, quanti anni hanno, dove abitano, dove lavorano, e cosa piace loro.*)
+
+**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas. (*Scrivi cinque cose che ti piacciono, e cinque cose che non ti piacciono.*)
+
+Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+**Exemple** (*esempio*)
 
 a) Mon père s'appelle Luigi. Il travaille dans une banque. Ma mère s'appelle Anna. Elle ne travaille pas. Mes parents habitent à Florence. J'ai une sœur, Chiara. Elle étudie la médecine à Bologne. Elle aime beaucoup la musique.
 
 b) J'aime le café, la mer, le cinéma, le chocolat et voyager. Je n'aime pas le thé, la pluie, le football, la télévision et travailler le dimanche.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -382,6 +398,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. La mère de Léa travaille dans un hôpital. (*La madre di Léa lavora in un ospedale.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
+
+</details>
+
 <!-- audio:listen 09-une-enquete | Enquêtrice=f; M. Lambert=m -->
 ### Dialogue 2 — Une enquête (*Dialogo 2 — Un sondaggio*)
 
@@ -411,6 +434,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. Le soir, ils écoutent la radio. (*La sera ascoltano la radio.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-la-famille-d-ines -->
 ### Texte — La famille d'Inès (*Testo — La famiglia di Inès*)
 
@@ -431,13 +461,7 @@ Je m'appelle Inès. (*Mi chiamo Inès.*) J'ai seize ans, et j'habite à Marseill
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
-
-**Dialogue 1 :** 1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
-
-**Dialogue 2 :** 1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
-
-**Texte :**
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
 1. Elle a seize ans.
 2. Elle habite à Marseille.

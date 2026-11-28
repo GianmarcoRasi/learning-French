@@ -96,6 +96,13 @@ Mais Ada ne répond pas. (*Ma Ada non risponde.*)
 5. Ada sait que Thomas aime le café avec deux sucres. (*Ada sa che Thomas prende il caffè con due zuccheri.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, il habite seul · 2. vrai · 3. vrai · 4. faux, c'est une petite machine blanche · 5. vrai
+
+</details>
+
 <!-- audio:listen 03-chapitre-2 | Narration=f; Thomas=m; Ada=f; Annonce=m; Sophie=f -->
 ### Chapitre 2 — Le train de huit heures quinze (*Capitolo 2 — Il treno delle otto e un quarto*)
 
@@ -130,6 +137,17 @@ Pour Sophie, c'est une blague. (*Per Sophie è uno scherzo.*) Mais Thomas a un p
 4. Quel train est-ce que Thomas prend ? (*Quale treno prende Thomas?*)
 5. À quelle heure est-ce qu'il arrive au bureau ? (*A che ora arriva in ufficio?*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Il se réveille à huit heures et demie.
+2. Parce qu'il est en retard.
+3. Il est bloqué dans un tunnel.
+4. Il prend le train de neuf heures.
+5. Il arrive au bureau à dix heures.
+
+</details>
 
 <!-- audio:listen 04-chapitre-3 | Narration=f; Thomas=m; Ada=f -->
 ### Chapitre 3 — Les questions de Thomas (*Capitolo 3 — Le domande di Thomas*)
@@ -167,6 +185,13 @@ Cette nuit, Thomas ne dort pas. (*Quella notte Thomas non dorme.*)
 5. Samedi, Thomas va aller au café de la gare. (*Sabato Thomas andrà al bar della stazione.*)
 6. Cette nuit, Thomas dort bien. (*Quella notte Thomas dorme bene.*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vrai · 2. faux, il pleut · 3. vrai · 4. faux, elle dit : « Je ne suis pas une assistante normale. » · 5. vrai · 6. faux, il ne dort pas
+
+</details>
 
 <!-- audio:listen 05-chapitre-4 | Narration=f; Thomas=m; Lucie=f; Ada=f -->
 ### Chapitre 4 — Le café de la gare (*Capitolo 4 — Il bar della stazione*)
@@ -210,6 +235,18 @@ Puis l'écran est noir, pour toujours. (*Poi lo schermo torna nero, per sempre.*
 6. À ton avis, qui est Ada ? (*Secondo te, chi è Ada?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Il est au café à dix heures moins cinq.
+2. Il voit le mot « Ada ».
+3. Elle travaille sur une intelligence artificielle.
+4. Ils parlent pendant trois heures.
+5. Il y a un message : « Merci, papa. Maman est belle, non ? À bientôt. Ta fille, Ada. »
+6. C'est la fille de Thomas et de Lucie. Elle vient de 2061 !
+
+</details>
+
 ---
 
 <!-- audio:repeat 06-ecriture -->
@@ -227,30 +264,9 @@ Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scrit
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Chapitre 1 :** 1. faux, il habite seul · 2. vrai · 3. vrai · 4. faux, c'est une petite machine blanche · 5. vrai
-
-**Chapitre 2 :**
-
-1. Il se réveille à huit heures et demie.
-2. Parce qu'il est en retard.
-3. Il est bloqué dans un tunnel.
-4. Il prend le train de neuf heures.
-5. Il arrive au bureau à dix heures.
-
-**Chapitre 3 :** 1. vrai · 2. faux, il pleut · 3. vrai · 4. faux, elle dit : « Je ne suis pas une assistante normale. » · 5. vrai · 6. faux, il ne dort pas
-
-**Chapitre 4 :**
-
-1. Il est au café à dix heures moins cinq.
-2. Il voit le mot « Ada ».
-3. Elle travaille sur une intelligence artificielle.
-4. Ils parlent pendant trois heures.
-5. Il y a un message : « Merci, papa. Maman est belle, non ? À bientôt. Ta fille, Ada. »
-6. C'est la fille de Thomas et de Lucie. Elle vient de 2061 !
-
-**Après l'histoire — exemple** (*esempio*)
+**Exemple** (*esempio*)
 
 a) Thomas habite seul à Lyon, avec une assistante intelligente, Ada. Un jour, Ada ne réveille pas Thomas, et il ne prend pas le train de huit heures quinze. Ce train est bloqué dans un tunnel. Ada dit : « Je viens de l'avenir. » Au café de la gare, Thomas rencontre Lucie, et Ada est leur fille !
 
