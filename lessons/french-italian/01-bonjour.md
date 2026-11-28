@@ -30,10 +30,10 @@ Pour réviser, il existe aussi une [version seulement en français](../french-on
 ## Partie 1 — Apprenons (*Parte 1 — Impariamo*)
 
 <!-- bilingual -->
-Chaque section a une piste audio. (*Ogni sezione ha una traccia audio.*) Pour chaque mot ou chaque phrase, la voix lit le français, puis l'italien, puis te demande de répéter. (*Per ogni parola o frase, la voce legge il francese, poi l'italiano, poi ti chiede di ripetere.*) Elle redit le français et te laisse une pause : répète à voix haute, même si tu te sens un peu bizarre ! (*Ripete il francese e ti lascia una pausa: ripeti ad alta voce, anche se ti senti un po' strano!*) Parler, c'est la seule façon d'apprendre à parler. (*Parlare è l'unico modo per imparare a parlare.*)
+Chaque section a une piste audio. (*Ogni sezione ha una traccia audio.*) Au début, la voix te dit : « Écoute et répète. » (*All'inizio la voce ti dice: «Ascolta e ripeti».*) Pour chaque mot ou chaque phrase, elle lit le français, puis l'italien, puis elle redit deux fois le français et te laisse une pause : répète à voix haute, même si tu te sens un peu bizarre ! (*Per ogni parola o frase, legge il francese, poi l'italiano, poi ripete due volte il francese e ti lascia una pausa: ripeti ad alta voce, anche se ti senti un po' strano!*) Parler, c'est la seule façon d'apprendre à parler. (*Parlare è l'unico modo per imparare a parlare.*)
 <!-- /bilingual -->
 <!-- french-only
-Chaque section a une piste audio. Pour chaque mot ou chaque phrase, la voix lit le français, puis te demande de répéter et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
+Chaque section a une piste audio. Au début, la voix te dit : « Écoute et répète. » Pour chaque mot ou chaque phrase, elle lit le français, puis le redit deux fois et te laisse une pause : répète à voix haute ! Parler, c'est la seule façon d'apprendre à parler.
 -->
 <!-- /audio -->
 
