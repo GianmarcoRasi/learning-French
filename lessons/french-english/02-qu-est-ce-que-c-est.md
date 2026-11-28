@@ -236,7 +236,7 @@ j'ai · tu as · il / elle a · nous avons · vous avez · ils / elles ont
 
 🎧 [06-exercices.mp3](../../audio/french-english/02-qu-est-ce-que-c-est/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Write the answers without looking at the text, then check them against the solutions at the end.*)
+Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Write the answers without looking at the text, then check them against the solution below each exercise.*)
 
 ### Exercice 1 — Les nombres (*Exercise 1 — Numbers*)
 
@@ -259,6 +259,15 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. six
 6. treize
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. trois · 2. sept · 3. onze · 4. quatorze · 5. seize · 6. dix-neuf · 7. vingt
+
+b) 1. 15 · 2. 12 · 3. 8 · 4. 17 · 5. 6 · 6. 13
+
+</details>
+
 ### Exercice 2 — Les articles (*Exercise 2 — Articles*)
 
 **a)** Écris **un**, **une** ou **des**. (*Write **un**, **une** or **des**.*)<!-- en: Write the right indefinite article. -->
@@ -279,6 +288,15 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. ___ chaises
 6. ___ sac
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. un · 2. une · 3. un · 4. des · 5. un · 6. une
+
+b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
+
+</details>
+
 ### Exercice 3 — Complète avec le verbe avoir (*Exercise 3 — Fill in the verb to have*)
 
 1. J'___ dix-huit ans.
@@ -287,6 +305,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 4. Nous ___ un chien.
 5. Vous ___ des enfants ?
 6. Marie et Sophie ___ seize ans.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. ai · 2. as · 3. a · 4. avons · 5. avez · 6. ont
+
+</details>
 
 ### Exercice 4 — Être ou avoir ? (*Exercise 4 — To be or to have?*)
 
@@ -299,6 +324,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 7. Ils ___ de Lyon.
 8. Vous ___ madame Martin ?
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. suis · 2. ai · 3. est · 4. a · 5. sommes · 6. ont · 7. sont · 8. êtes
+
+</details>
+
 ### Exercice 5 — Traduis en français (*Exercise 5 — Translate into French*)
 
 1. (*What is it? It's a key.*)
@@ -309,39 +341,8 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 6. (*They have two children.*)
 7. (*How much is it? It's three euros.*)
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
-
-**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont. (*Introduce yourself in five or six sentences: your name, how old you are, where you're from, whether you have any brothers and sisters, and how old they are.*)
-
-**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? (*Describe your bag or your table in four or five sentences: what's there?*) Utilise **il y a**, **sur**, **sous** et **dans**. (*Use **il y a**, **sur**, **sous** and **dans**.*)<!-- en: Use the words for there is, on, under, and in. --> Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article. (*If you don't know the name of an object, look it up in the dictionary, and write it with its article.*)
-
-Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Exercice 1**
-
-a) 1. trois · 2. sept · 3. onze · 4. quatorze · 5. seize · 6. dix-neuf · 7. vingt
-
-b) 1. 15 · 2. 12 · 3. 8 · 4. 17 · 5. 6 · 6. 13
-
-**Exercice 2**
-
-a) 1. un · 2. une · 3. un · 4. des · 5. un · 6. une
-
-b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
-
-**Exercice 3**
-
-1. ai · 2. as · 3. a · 4. avons · 5. avez · 6. ont
-
-**Exercice 4**
-
-1. suis · 2. ai · 3. est · 4. a · 5. sommes · 6. ont · 7. sont · 8. êtes
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Qu'est-ce que c'est ? — C'est une clé.
 2. Ce sont des livres.
@@ -351,13 +352,28 @@ b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
 6. Ils ont deux enfants.
 7. C'est combien ? — C'est trois euros.
 
-**Exercice 6 — exemple** (*example*)
+</details>
+
+### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+
+**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont. (*Introduce yourself in five or six sentences: your name, how old you are, where you're from, whether you have any brothers and sisters, and how old they are.*)
+
+**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? (*Describe your bag or your table in four or five sentences: what's there?*) Utilise **il y a**, **sur**, **sous** et **dans**. (*Use **il y a**, **sur**, **sous** and **dans**.*)<!-- en: Use the words for there is, on, under, and in. --> Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article. (*If you don't know the name of an object, look it up in the dictionary, and write it with its article.*)
+
+Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple** (*example*)
 
 a) Bonjour ! Je m'appelle Marco. J'ai vingt ans. Je suis italien, je suis de Turin. J'ai une sœur. Elle a seize ans.
 
 b) Dans mon sac, il y a un téléphone, des clés et un livre. Il y a aussi une pomme. Sur la table, il y a un ordinateur. Sous la table, il y a une chaise.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -409,6 +425,13 @@ Pour chaque texte : (*For each text:*)
 5. Ça fait dix euros. (*It comes to ten euros.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, elles sont à trois euros le kilo · 3. vrai · 4. faux, il y a des fraises · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-l-universite | Hugo=m; Emma=f -->
 ### Dialogue 2 — À l'université (*Dialogue 2 — At the university*)
 
@@ -436,6 +459,13 @@ Pour chaque texte : (*For each text:*)
 5. Le cours est dans la salle quatorze. (*The class is in room fourteen.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il a vingt ans · 3. faux, elle a un frère et une sœur · 4. vrai · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-ma-chambre -->
 ### Texte — Ma chambre (*Text — My bedroom*)
 
@@ -456,13 +486,7 @@ Je m'appelle Chloé, et j'ai dix-huit ans. (*My name is Chloé, and I'm eighteen
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, elles sont à trois euros le kilo · 3. vrai · 4. faux, il y a des fraises · 5. vrai
-
-**Dialogue 2 :** 1. vrai · 2. faux, il a vingt ans · 3. faux, elle a un frère et une sœur · 4. vrai · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle a dix-huit ans.
 2. Elle habite à Bordeaux.

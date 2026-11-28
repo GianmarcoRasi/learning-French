@@ -218,7 +218,7 @@ j'ai · tu as · il / elle a · nous avons · vous avez · ils / elles ont
 
 🎧 [06-exercices.mp3](../../audio/french-only/02-qu-est-ce-que-c-est/06-exercices.mp3)
 
-Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin.
+Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice.
 
 ### Exercice 1 — Les nombres
 
@@ -241,6 +241,15 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. six
 6. treize
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. trois · 2. sept · 3. onze · 4. quatorze · 5. seize · 6. dix-neuf · 7. vingt
+
+b) 1. 15 · 2. 12 · 3. 8 · 4. 17 · 5. 6 · 6. 13
+
+</details>
+
 ### Exercice 2 — Les articles
 
 **a)** Écris **un**, **une** ou **des**.
@@ -261,6 +270,15 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. ___ chaises
 6. ___ sac
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. un · 2. une · 3. un · 4. des · 5. un · 6. une
+
+b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
+
+</details>
+
 ### Exercice 3 — Complète avec le verbe avoir
 
 1. J'___ dix-huit ans.
@@ -269,6 +287,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 4. Nous ___ un chien.
 5. Vous ___ des enfants ?
 6. Marie et Sophie ___ seize ans.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. ai · 2. as · 3. a · 4. avons · 5. avez · 6. ont
+
+</details>
 
 ### Exercice 4 — Être ou avoir ?
 
@@ -281,6 +306,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 7. Ils ___ de Lyon.
 8. Vous ___ madame Martin ?
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. suis · 2. ai · 3. est · 4. a · 5. sommes · 6. ont · 7. sont · 8. êtes
+
+</details>
+
 ### Exercice 5 — Traduis en français
 
 1. (*Che cos'è? È una chiave.*)
@@ -291,39 +323,8 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 6. (*Hanno due figli.*)
 7. (*Quanto costa? Costa tre euro.*)
 
-### Exercice 6 — Écriture
-
-**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont.
-
-**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? Utilise **il y a**, **sur**, **sous** et **dans**. Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article.
-
-Lis à voix haute ce que tu as écrit.
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions</b></summary>
-
-**Exercice 1**
-
-a) 1. trois · 2. sept · 3. onze · 4. quatorze · 5. seize · 6. dix-neuf · 7. vingt
-
-b) 1. 15 · 2. 12 · 3. 8 · 4. 17 · 5. 6 · 6. 13
-
-**Exercice 2**
-
-a) 1. un · 2. une · 3. un · 4. des · 5. un · 6. une
-
-b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
-
-**Exercice 3**
-
-1. ai · 2. as · 3. a · 4. avons · 5. avez · 6. ont
-
-**Exercice 4**
-
-1. suis · 2. ai · 3. est · 4. a · 5. sommes · 6. ont · 7. sont · 8. êtes
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Qu'est-ce que c'est ? — C'est une clé.
 2. Ce sont des livres.
@@ -333,13 +334,28 @@ b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
 6. Ils ont deux enfants.
 7. C'est combien ? — C'est trois euros.
 
-**Exercice 6 — exemple**
+</details>
+
+### Exercice 6 — Écriture
+
+**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont.
+
+**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? Utilise **il y a**, **sur**, **sous** et **dans**. Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article.
+
+Lis à voix haute ce que tu as écrit.
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple**
 
 a) Bonjour ! Je m'appelle Marco. J'ai vingt ans. Je suis italien, je suis de Turin. J'ai une sœur. Elle a seize ans.
 
 b) Dans mon sac, il y a un téléphone, des clés et un livre. Il y a aussi une pomme. Sur la table, il y a un ordinateur. Sous la table, il y a une chaise.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -383,6 +399,13 @@ Pour chaque texte :
 5. Ça fait dix euros.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, elles sont à trois euros le kilo · 3. vrai · 4. faux, il y a des fraises · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-l-universite | Hugo=m; Emma=f -->
 ### Dialogue 2 — À l'université
 
@@ -410,6 +433,13 @@ Pour chaque texte :
 5. Le cours est dans la salle quatorze.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il a vingt ans · 3. faux, elle a un frère et une sœur · 4. vrai · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-ma-chambre -->
 ### Texte — Ma chambre
 
@@ -430,13 +460,7 @@ Je m'appelle Chloé, et j'ai dix-huit ans. Je suis étudiante à Bordeaux. Voici
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, elles sont à trois euros le kilo · 3. vrai · 4. faux, il y a des fraises · 5. vrai
-
-**Dialogue 2 :** 1. vrai · 2. faux, il a vingt ans · 3. faux, elle a un frère et une sœur · 4. vrai · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle a dix-huit ans.
 2. Elle habite à Bordeaux.

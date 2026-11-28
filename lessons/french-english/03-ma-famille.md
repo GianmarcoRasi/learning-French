@@ -218,7 +218,7 @@ je parle · tu parles · il / elle parle · nous parlons · vous parlez · ils /
 
 🎧 [06-exercices.mp3](../../audio/french-english/03-ma-famille/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Write the answers without looking at the text, then check them against the solutions at the end.*)
+Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Write the answers without looking at the text, then check them against the solution below each exercise.*)
 
 ### Exercice 1 — Les possessifs (*Exercise 1 — Possessives*)
 
@@ -238,6 +238,15 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 3. Tom et ___ enfants. — il
 4. Tu habites avec ___ grand-mère ? — tu
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
+
+b) 1. ton · 2. son · 3. ses · 4. ta
+
+</details>
+
 ### Exercice 2 — Conjugue le verbe (*Exercise 2 — Conjugate the verb*)
 
 1. Je ___ français. — parler
@@ -246,6 +255,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 4. Vous ___ où ? — travailler
 5. Ils ___ le français. — étudier
 6. Elle ___ la télévision. — regarder
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
+
+</details>
 
 ### Exercice 3 — La forme négative (*Exercise 3 — The negative form*)
 
@@ -258,6 +274,18 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. J'ai un frère.
 6. Elle a des enfants.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Je ne parle pas anglais.
+2. Je n'habite pas à Paris.
+3. Il n'est pas italien.
+4. Nous n'aimons pas le thé.
+5. Je n'ai pas de frère.
+6. Elle n'a pas d'enfants.
+
+</details>
+
 ### Exercice 4 — Est-ce que… ? (*Exercise 4 — Asking questions*)
 
 Écris les questions avec **est-ce que**. (*Write the questions with **est-ce que**.*)<!-- en: Write the questions with the question form you learned. -->
@@ -266,6 +294,16 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 2. Vous avez des enfants.
 3. Il travaille ici.
 4. Elles aiment le chocolat.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Est-ce que tu habites à Rome ?
+2. Est-ce que vous avez des enfants ?
+3. Est-ce qu'il travaille ici ?
+4. Est-ce qu'elles aiment le chocolat ?
+
+</details>
 
 ### Exercice 5 — Traduis en français (*Exercise 5 — Translate into French*)
 
@@ -276,45 +314,8 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. (*I don't have any children.*)
 6. (*Who is it? It's her brother.*)
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
-
-**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment. (*Introduce your family in six to eight sentences: their names, how old they are, where they live, where they work, and what they like.*)
-
-**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas. (*Write five things you like, and five things you don't like.*)
-
-Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Exercice 1**
-
-a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
-
-b) 1. ton · 2. son · 3. ses · 4. ta
-
-**Exercice 2**
-
-1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
-
-**Exercice 3**
-
-1. Je ne parle pas anglais.
-2. Je n'habite pas à Paris.
-3. Il n'est pas italien.
-4. Nous n'aimons pas le thé.
-5. Je n'ai pas de frère.
-6. Elle n'a pas d'enfants.
-
-**Exercice 4**
-
-1. Est-ce que tu habites à Rome ?
-2. Est-ce que vous avez des enfants ?
-3. Est-ce qu'il travaille ici ?
-4. Est-ce qu'elles aiment le chocolat ?
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Sa sœur étudie l'anglais.
 2. Je n'habite pas à Milan.
@@ -323,13 +324,28 @@ b) 1. ton · 2. son · 3. ses · 4. ta
 5. Je n'ai pas d'enfants.
 6. Qui est-ce ? — C'est son frère.
 
-**Exercice 6 — exemple** (*example*)
+</details>
+
+### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+
+**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment. (*Introduce your family in six to eight sentences: their names, how old they are, where they live, where they work, and what they like.*)
+
+**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas. (*Write five things you like, and five things you don't like.*)
+
+Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple** (*example*)
 
 a) Mon père s'appelle Luigi. Il travaille dans une banque. Ma mère s'appelle Anna. Elle ne travaille pas. Mes parents habitent à Florence. J'ai une sœur, Chiara. Elle étudie la médecine à Bologne. Elle aime beaucoup la musique.
 
 b) J'aime le café, la mer, le cinéma, le chocolat et voyager. Je n'aime pas le thé, la pluie, le football, la télévision et travailler le dimanche.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -382,6 +398,13 @@ Pour chaque texte : (*For each text:*)
 5. La mère de Léa travaille dans un hôpital. (*Léa's mother works in a hospital.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
+
+</details>
+
 <!-- audio:listen 09-une-enquete | Enquêtrice=f; M. Lambert=m -->
 ### Dialogue 2 — Une enquête (*Dialogue 2 — A survey*)
 
@@ -411,6 +434,13 @@ Pour chaque texte : (*For each text:*)
 5. Le soir, ils écoutent la radio. (*In the evening, they listen to the radio.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-la-famille-d-ines -->
 ### Texte — La famille d'Inès (*Text — Inès's family*)
 
@@ -431,13 +461,7 @@ Je m'appelle Inès. (*My name is Inès.*) J'ai seize ans, et j'habite à Marseil
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Dialogue 1 :** 1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
-
-**Dialogue 2 :** 1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle a seize ans.
 2. Elle habite à Marseille.

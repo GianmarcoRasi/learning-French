@@ -192,7 +192,7 @@ je suis · tu es · il / elle est · nous sommes · vous êtes · ils / elles so
 
 🎧 [06-exercices.mp3](../../audio/french-only/01-bonjour/06-exercices.mp3)
 
-Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin.
+Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice.
 
 ### Exercice 1 — Traduis en français
 
@@ -205,6 +205,20 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 7. (*Grazie mille! Prego.*)
 8. (*Arrivederci, a domani!*)
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Bonsoir, madame.
+2. Salut ! Ça va ? — ou : Comment ça va ?
+3. Je m'appelle Luca, je suis italien.
+4. Vous êtes français ?
+5. Elle est de Lyon.
+6. Nous sommes à Paris.
+7. Merci beaucoup ! — De rien.
+8. Au revoir, à demain !
+
+</details>
+
 ### Exercice 2 — Complète avec le verbe être
 
 1. Je ___ italien.
@@ -216,6 +230,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 7. Anna et Sophie ___ à Paris.
 8. Il ___ de Turin.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
+
+</details>
+
 ### Exercice 3 — Tu ou vous ?
 
 Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris comment tu demandes son nom à la personne.
@@ -225,6 +246,17 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 3. Le réceptionniste d'un hôtel.
 4. Un enfant, au parc.
 5. Deux enfants ensemble, au parc.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. tu — Comment tu t'appelles ?
+2. vous — Comment vous appelez-vous ?
+3. vous — Comment vous appelez-vous ?
+4. tu — Comment tu t'appelles ?
+5. vous, parce que ce sont deux personnes — Comment vous appelez-vous ?
+
+</details>
 
 ### Exercice 4 — Masculin et féminin
 
@@ -237,6 +269,13 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 5. américain → ___
 6. anglais → ___
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
+
+</details>
+
 ### Exercice 5 — Écriture
 
 **a)** Écris cinq ou six phrases pour te présenter : salue, dis comment tu t'appelles, ta nationalité, d'où tu viens, où tu habites, et dis au revoir.
@@ -244,39 +283,11 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 **b)** Écris un petit dialogue formel, de six à huit répliques. Tu arrives le soir dans un hôtel, à Paris. Tu dis bonsoir, le réceptionniste te demande ton nom et si tu es italien, puis vous vous dites au revoir.
 
 Lis à voix haute ce que tu as écrit.
-<!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
+<summary><b>Solution</b></summary>
 
-**Exercice 1**
-
-1. Bonsoir, madame.
-2. Salut ! Ça va ? — ou : Comment ça va ?
-3. Je m'appelle Luca, je suis italien.
-4. Vous êtes français ?
-5. Elle est de Lyon.
-6. Nous sommes à Paris.
-7. Merci beaucoup ! — De rien.
-8. Au revoir, à demain !
-
-**Exercice 2**
-
-1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
-
-**Exercice 3**
-
-1. tu — Comment tu t'appelles ?
-2. vous — Comment vous appelez-vous ?
-3. vous — Comment vous appelez-vous ?
-4. tu — Comment tu t'appelles ?
-5. vous, parce que ce sont deux personnes — Comment vous appelez-vous ?
-
-**Exercice 4**
-
-1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
-
-**Exercice 5 — exemple**
+**Exemple**
 
 a) Bonjour ! Je m'appelle Giulia. Je suis italienne. Je suis de Bologne, mais j'habite à Milan. Au revoir et à bientôt !
 
@@ -290,6 +301,8 @@ b)
 - Merci beaucoup. Bonne nuit, monsieur !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -333,6 +346,13 @@ Pour chaque texte :
 5. Léa et Marco sont étudiants.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-l-hotel | Réceptionniste=f; M. Rossi=m -->
 ### Dialogue 2 — À l'hôtel
 
@@ -360,6 +380,13 @@ Pour chaque texte :
 5. La réceptionniste et monsieur Rossi utilisent **vous**.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-je-me-presente -->
 ### Texte — Je me présente
 
@@ -379,13 +406,7 @@ Bonjour ! Je m'appelle Sophie. Je suis française. Je suis de Marseille, mais j'
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
-
-**Dialogue 2 :** 1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle s'appelle Sophie.
 2. Non, elle est française.

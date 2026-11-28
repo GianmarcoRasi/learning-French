@@ -33,6 +33,8 @@ voice says the letter.
   declared after the `|`. `Narration=f` (or m) declares the voice of the
   lines without a label; it is the default French voice otherwise.
 
+A <details> box inside a block (the solution of an exercise) is not read.
+
 Blocks with the same name go into the same track,
 audio/french-<language>/<lesson>/<name>.mp3.
 
@@ -130,6 +132,7 @@ SENTENCE_END_RE = re.compile(r"(?<=[.!?])\s+")
 COMMENT_RE = re.compile(r"<!--.*?-->")
 BILINGUAL_RE = re.compile(r"<!--\s*bilingual\s*-->\n?(.*?)<!--\s*/bilingual\s*-->\n?", re.S)
 FRENCH_ONLY_RE = re.compile(r"<!--\s*french-only\s*\n(.*?)-->\n?", re.S)
+DETAILS_RE = re.compile(r"<details>.*?</details>", re.S)   # solutions: not read aloud
 LINK_RE = re.compile(r"\[([^\]]*)\]\([^)]*\)")
 SYMBOL_RE = re.compile("[\U0001F000-\U0001FFFF←-⇿☀-➿️]")
 
@@ -334,10 +337,11 @@ def lesson_tracks(text, tr, french_only=False):
     """{track name: steps}, in the order the tracks appear in the lesson."""
     tracks = {}
     for m in BLOCK_RE.finditer(version(text, french_only)):
+        body = DETAILS_RE.sub("", m["body"])
         if m["mode"] == "repeat":
-            steps = repeat_script(m["body"], tr, french_only)
+            steps = repeat_script(body, tr, french_only)
         else:
-            steps = listen_script(m["body"], m["voices"], tr, french_only)
+            steps = listen_script(body, m["voices"], tr, french_only)
         tracks.setdefault(m["name"], []).extend(steps)
     return tracks
 

@@ -2,28 +2,26 @@
 
 A French course for Italian and English speakers, to learn to speak and write French from scratch.
 
+**Read and listen to the course on its website: <https://gianmarcorasi.github.io/learning-French/>**
+
 ## Lessons
 
-| # | French only | With Italian translation | With English translation | Topics |
-|---|---|---|---|---|
-| 1 | [Bonjour !](lessons/french-only/01-bonjour.md) | [Bonjour !](lessons/french-italian/01-bonjour.md) | [Bonjour !](lessons/french-english/01-bonjour.md) | greetings, *tu* and *vous*, introducing yourself, nationalities, the verb *être* |
-| 2 | [Qu'est-ce que c'est ?](lessons/french-only/02-qu-est-ce-que-c-est.md) | [Qu'est-ce que c'est ?](lessons/french-italian/02-qu-est-ce-que-c-est.md) | [Qu'est-ce que c'est ?](lessons/french-english/02-qu-est-ce-que-c-est.md) | numbers 0–20, nasal vowels, articles and gender, *c'est* and *il y a*, the verb *avoir*, age |
-| 3 | [Ma famille](lessons/french-only/03-ma-famille.md) | [Ma famille](lessons/french-italian/03-ma-famille.md) | [Ma famille](lessons/french-english/03-ma-famille.md) | family, possessives, *-er* verbs and *aimer*, negation, questions with *est-ce que* and *si* |
-| 4 | [Ma journée](lessons/french-only/04-ma-journee.md) | [Ma journée](lessons/french-italian/04-ma-journee.md) | [Ma journée](lessons/french-english/04-ma-journee.md) | numbers 21–69, telling the time, days of the week, reflexive verbs, the verb *faire* |
-| 5 | [En ville](lessons/french-only/05-en-ville.md) | [En ville](lessons/french-italian/05-en-ville.md) | [En ville](lessons/french-english/05-en-ville.md) | numbers 70–100, places in town, the verb *aller*, *au* / *à la*, the near future, asking the way |
+1. **Bonjour !** — greetings, *tu* and *vous*, introducing yourself, nationalities, the verb *être*
+2. **Qu'est-ce que c'est ?** — numbers 0–20, nasal vowels, articles and gender, *c'est* and *il y a*, the verb *avoir*, age
+3. **Ma famille** — family, possessives, *-er* verbs and *aimer*, negation, questions with *est-ce que* and *si*
+4. **Ma journée** — numbers 21–69, telling the time, days of the week, reflexive verbs, the verb *faire*
+5. **En ville** — numbers 70–100, places in town, the verb *aller*, *au* / *à la*, the near future, asking the way
+
+Each lesson comes in three versions: French only, with the Italian translation, and with the
+English translation. The markdown files are in [`lessons/`](lessons).
 
 ## Stories
 
-Longer stories to read and listen to after lesson 5, one for each genre. They are told in the
-present, with the words and grammar of lessons 1–5; the few new words are listed at the start.
-Each story has four chapters, each with its track and questions, and a writing exercise at the end.
-
-| Genre | French only | With Italian translation | With English translation |
-|---|---|---|---|
-| Fantasy | [La clé d'argent](lessons/french-only/histoire-fantastique-la-cle-d-argent.md) | [La clé d'argent](lessons/french-italian/histoire-fantastique-la-cle-d-argent.md) | [La clé d'argent](lessons/french-english/histoire-fantastique-la-cle-d-argent.md) |
-| Mystery | [La Dame en bleu](lessons/french-only/histoire-policiere-la-dame-en-bleu.md) | [La Dame en bleu](lessons/french-italian/histoire-policiere-la-dame-en-bleu.md) | [La Dame en bleu](lessons/french-english/histoire-policiere-la-dame-en-bleu.md) |
-| Sci-fi | [Ada sait tout](lessons/french-only/histoire-science-fiction-ada-sait-tout.md) | [Ada sait tout](lessons/french-italian/histoire-science-fiction-ada-sait-tout.md) | [Ada sait tout](lessons/french-english/histoire-science-fiction-ada-sait-tout.md) |
-| Romance | [Le café de huit heures](lessons/french-only/histoire-amour-le-cafe-de-huit-heures.md) | [Le café de huit heures](lessons/french-italian/histoire-amour-le-cafe-de-huit-heures.md) | [Le café de huit heures](lessons/french-english/histoire-amour-le-cafe-de-huit-heures.md) |
+Longer stories to read and listen to after lesson 5, one for each genre: *La clé d'argent*
+(fantasy), *La Dame en bleu* (mystery), *Ada sait tout* (sci-fi) and *Le café de huit heures*
+(romance). They are told in the present, with the words and grammar of lessons 1–5; the few new
+words are listed at the start. Each story has four chapters, each with its track and questions,
+and a writing exercise at the end.
 
 A story is a lesson file named `histoire-<genre>-<title>.md` (genres: `fantastique`, `policiere`,
 `science-fiction`, `amour`), written like the lessons and with audio made the same way. The website
@@ -37,11 +35,21 @@ If the course helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/qw
 
 ## Reading and listening on a phone
 
-The lessons are also published as a website, with an audio player in the text
-of each section: <https://gianmarcorasi.github.io/learning-French/>. On the phone,
-use *Add to Home Screen* (Safari's share menu, or Chrome's ⋮ menu) to open it like
-an app. The **▶ Tout** button at the top plays all the audio of the lesson, one track
-after the other, and the **1×** button changes the speed of the audio.
+The lessons are also published as a website: <https://gianmarcorasi.github.io/learning-French/>.
+On the phone, use *Add to Home Screen* (Safari's share menu, or Chrome's ⋮ menu) to open it like
+an app.
+
+On each lesson page:
+
+- **The index** (*Sommaire*) lists the sections and highlights the one you are reading. On a wide
+  screen it stays at the left of the text; on a phone, the **☰** button opens it.
+- **▶ next to a heading** plays the track of that section, in the player of the top bar, where
+  you can move in the track. Tap it again to pause.
+- **The texts to listen to** (dialogues, stories) are folded, so you can listen before reading:
+  tap *Le texte* to open them.
+- **The solution** of each exercise is right below it, folded: tap *Solution* to open it.
+- The **▶ Tout** button at the top plays all the audio of the lesson, one track after the other,
+  and the **1×** button changes the speed of the audio.
 
 *Tout* keeps playing with the screen off, and can be paused, resumed or moved to the
 previous or next track from the lock screen. If it is interrupted (a call, or the
@@ -72,7 +80,8 @@ speakers. It has two parts:
    Listen first without reading (the track plays the French only), then listen again
    line by line with the translation, then read the text and answer the questions.
 
-Solutions are at the end of each part, folded inside a *Solutions* box.
+The solution of each exercise is right below it, folded inside a *Solution* box (`<details>`).
+Inside an audio block, the box is not read aloud.
 
 Conventions used in the text:
 

@@ -226,7 +226,7 @@ je vais · tu vas · il / elle / on va · nous allons · vous allez · ils / ell
 
 🎧 [06-exercices.mp3](../../audio/french-italian/05-en-ville/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Scrivi le risposte senza guardare il testo, poi controlla con le soluzioni alla fine.*)
+Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Scrivi le risposte senza guardare il testo, poi controlla con la soluzione, sotto ogni esercizio.*)
 
 ### Exercice 1 — Les nombres (*Esercizio 1 — I numeri*)
 
@@ -245,6 +245,15 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 3. quatre-vingt-dix-huit
 4. soixante et onze
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
+
+b) 1. 76 · 2. 84 · 3. 98 · 4. 71
+
+</details>
+
 ### Exercice 2 — Au, à la, à l' ou aux ? (*Esercizio 2 — Au, à la, à l' o aux?*)<!-- it: Esercizio 2 — Le preposizioni articolate con a -->
 
 1. Je vais ___ banque.
@@ -254,6 +263,13 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 5. Ils vont ___ toilettes.
 6. Vous allez ___ hôpital ?
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
+
+</details>
+
 ### Exercice 3 — Le verbe aller (*Esercizio 3 — Il verbo andare*)
 
 1. Je ___ à la poste.
@@ -262,6 +278,13 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 4. Tu ___ où ?
 5. Vous ___ bien ?
 6. Marie ___ chez le médecin.
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
+
+</details>
 
 ### Exercice 4 — Le futur proche (*Esercizio 4 — Il futuro prossimo*)
 
@@ -273,6 +296,17 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 4. Ils regardent un film.
 5. Elle ne travaille pas.
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Je vais manger au restaurant.
+2. Nous allons visiter le musée.
+3. Tu vas faire les courses ?
+4. Ils vont regarder un film.
+5. Elle ne va pas travailler.
+
+</details>
+
 ### Exercice 5 — Traduis en français (*Esercizio 5 — Traduci in francese*)
 
 1. (*Mi scusi, dov'è la farmacia?*)
@@ -282,41 +316,8 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 5. (*Domani visiteremo il museo.*)
 6. (*Il parco è lontano? No, è a cinque minuti a piedi.*)
 
-### Exercice 6 — Écriture (*Esercizio 6 — Scrittura*)
-
-**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Descrivi il tuo quartiere in sei-otto frasi: che cosa c'è? Dove sono i luoghi?*) Utilise **près de**, **à côté de** et **en face de**. (*Usa **près de**, **à côté de** e **en face de**.*)<!-- it: Usa le espressioni per dire vicino, accanto e di fronte. -->
-
-**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Scrivi che cosa farai questo fine settimana, in cinque frasi, con il futuro prossimo.*)
-
-Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
-
-**Exercice 1**
-
-a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
-
-b) 1. 76 · 2. 84 · 3. 98 · 4. 71
-
-**Exercice 2**
-
-1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
-
-**Exercice 3**
-
-1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
-
-**Exercice 4**
-
-1. Je vais manger au restaurant.
-2. Nous allons visiter le musée.
-3. Tu vas faire les courses ?
-4. Ils vont regarder un film.
-5. Elle ne va pas travailler.
-
-**Exercice 5**
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
 1. Excusez-moi, où est la pharmacie ?
 2. Allez tout droit, puis tournez à droite.
@@ -325,13 +326,28 @@ b) 1. 76 · 2. 84 · 3. 98 · 4. 71
 5. Demain, nous allons visiter le musée.
 6. Le parc est loin ? — Non, c'est à cinq minutes à pied.
 
-**Exercice 6 — exemple** (*esempio*)
+</details>
+
+### Exercice 6 — Écriture (*Esercizio 6 — Scrittura*)
+
+**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Descrivi il tuo quartiere in sei-otto frasi: che cosa c'è? Dove sono i luoghi?*) Utilise **près de**, **à côté de** et **en face de**. (*Usa **près de**, **à côté de** e **en face de**.*)<!-- it: Usa le espressioni per dire vicino, accanto e di fronte. -->
+
+**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Scrivi che cosa farai questo fine settimana, in cinque frasi, con il futuro prossimo.*)
+
+Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+**Exemple** (*esempio*)
 
 a) J'habite dans un quartier calme, près de la gare. Dans ma rue, il y a une boulangerie et une pharmacie. La pharmacie est à côté de la boulangerie. En face de chez moi, il y a un petit parc. Le supermarché est un peu loin, à dix minutes à pied. Le samedi, il y a un marché sur la place, en face de l'église.
 
 b) Samedi matin, je vais faire les courses au marché. L'après-midi, je vais visiter un musée avec mon ami Luca. Le soir, nous allons manger au restaurant. Dimanche, je vais me reposer. Je ne vais pas travailler !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -382,6 +398,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. Le musée est loin : à une heure à pied. (*Il museo è lontano: a un'ora a piedi.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
+
+</details>
+
 <!-- audio:listen 09-le-programme-du-week-end | Emma=f; Hugo=m -->
 ### Dialogue 2 — Le programme du week-end (*Dialogo 2 — Il programma del fine settimana*)
 
@@ -408,6 +431,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. Dimanche soir, Hugo va manger chez ses parents. (*Domenica sera Hugo mangia a casa dei suoi genitori.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
+
+</details>
+
 <!-- audio:listen 10-mon-quartier -->
 ### Texte — Mon quartier (*Testo — Il mio quartiere*)
 
@@ -428,13 +458,7 @@ Je m'appelle Sofia. (*Mi chiamo Sofia.*) Je suis italienne, et j'habite à Borde
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
-
-**Dialogue 2 :** 1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
-
-**Texte :**
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
 1. Elle habite à Bordeaux.
 2. Il y a une boulangerie, une pharmacie et un petit restaurant.

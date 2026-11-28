@@ -215,7 +215,7 @@ je suis · tu es · il / elle est · nous sommes · vous êtes · ils / elles so
 
 🎧 [06-exercices.mp3](../../audio/french-italian/01-bonjour/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Scrivi le risposte senza guardare il testo, poi controlla con le soluzioni alla fine.*)
+Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Scrivi le risposte senza guardare il testo, poi controlla con la soluzione, sotto ogni esercizio.*)
 
 ### Exercice 1 — Traduis en français (*Esercizio 1 — Traduci in francese*)
 
@@ -228,6 +228,20 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 7. (*Grazie mille! Prego.*)
 8. (*Arrivederci, a domani!*)
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Bonsoir, madame.
+2. Salut ! Ça va ? — ou : Comment ça va ?
+3. Je m'appelle Luca, je suis italien.
+4. Vous êtes français ?
+5. Elle est de Lyon.
+6. Nous sommes à Paris.
+7. Merci beaucoup ! — De rien.
+8. Au revoir, à demain !
+
+</details>
+
 ### Exercice 2 — Complète avec le verbe être (*Esercizio 2 — Completa con il verbo essere*)
 
 1. Je ___ italien.
@@ -239,6 +253,13 @@ Prends une feuille et un stylo. (*Prendi carta e penna.*) Écris les réponses s
 7. Anna et Sophie ___ à Paris.
 8. Il ___ de Turin.
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
+
+</details>
+
 ### Exercice 3 — Tu ou vous ? (*Esercizio 3 — **Tu** o **vous**?*)<!-- it: Esercizio 3 — Dare del tu o del voi? -->
 
 Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris comment tu demandes son nom à la personne. (*Per ogni situazione scrivi se usi **tu** o **vous**. Poi scrivi come chiedi alla persona come si chiama.*)<!-- it: Per ogni situazione scrivi se dai del tu o del voi. Poi scrivi come chiedi alla persona come si chiama. -->
@@ -248,6 +269,17 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 3. Le réceptionniste d'un hôtel. (*Il receptionist di un albergo.*)
 4. Un enfant, au parc. (*Un bambino, al parco.*)
 5. Deux enfants ensemble, au parc. (*Due bambini insieme, al parco.*)
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. tu — Comment tu t'appelles ?
+2. vous — Comment vous appelez-vous ?
+3. vous — Comment vous appelez-vous ?
+4. tu — Comment tu t'appelles ?
+5. vous, parce que ce sont deux personnes (*vous, perché sono due persone*) — Comment vous appelez-vous ?
+
+</details>
 
 ### Exercice 4 — Masculin et féminin (*Esercizio 4 — Maschile e femminile*)
 
@@ -260,6 +292,13 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 5. américain → ___ (*americano*)
 6. anglais → ___ (*inglese*)
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
+
+</details>
+
 ### Exercice 5 — Écriture (*Esercizio 5 — Scrittura*)
 
 **a)** Écris cinq ou six phrases pour te présenter : salue, dis comment tu t'appelles, ta nationalité, d'où tu viens, où tu habites, et dis au revoir. (*Scrivi cinque o sei frasi per presentarti: saluta, di' come ti chiami, la tua nazionalità, di dove sei, dove abiti, e saluta.*)
@@ -267,39 +306,11 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 **b)** Écris un petit dialogue formel, de six à huit répliques. Tu arrives le soir dans un hôtel, à Paris. (*Scrivi un breve dialogo formale, di sei-otto battute. Arrivi la sera in un albergo, a Parigi.*) Tu dis bonsoir, le réceptionniste te demande ton nom et si tu es italien, puis vous vous dites au revoir. (*Saluti, il receptionist ti chiede come ti chiami e se sei italiano, poi vi salutate.*)
 
 Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
-<!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Exercice 1**
-
-1. Bonsoir, madame.
-2. Salut ! Ça va ? — ou : Comment ça va ?
-3. Je m'appelle Luca, je suis italien.
-4. Vous êtes français ?
-5. Elle est de Lyon.
-6. Nous sommes à Paris.
-7. Merci beaucoup ! — De rien.
-8. Au revoir, à demain !
-
-**Exercice 2**
-
-1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
-
-**Exercice 3**
-
-1. tu — Comment tu t'appelles ?
-2. vous — Comment vous appelez-vous ?
-3. vous — Comment vous appelez-vous ?
-4. tu — Comment tu t'appelles ?
-5. vous, parce que ce sont deux personnes (*vous, perché sono due persone*) — Comment vous appelez-vous ?
-
-**Exercice 4**
-
-1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
-
-**Exercice 5 — exemple** (*esempio*)
+**Exemple** (*esempio*)
 
 a) Bonjour ! Je m'appelle Giulia. Je suis italienne. Je suis de Bologne, mais j'habite à Milan. Au revoir et à bientôt !
 
@@ -313,6 +324,8 @@ b)
 - Merci beaucoup. Bonne nuit, monsieur !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -364,6 +377,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. Léa et Marco sont étudiants. (*Léa e Marco sono studenti.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-l-hotel | Réceptionniste=f; M. Rossi=m -->
 ### Dialogue 2 — À l'hôtel (*Dialogo 2 — In albergo*)
 
@@ -391,6 +411,13 @@ Pour chaque texte : (*Per ogni testo:*)
 5. La réceptionniste et monsieur Rossi utilisent **vous**. (*La receptionist e il signor Rossi usano **vous**.*)<!-- it: La receptionist e il signor Rossi si danno del voi. -->
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-je-me-presente -->
 ### Texte — Je me présente (*Testo — Mi presento*)
 
@@ -410,13 +437,7 @@ Bonjour ! Je m'appelle Sophie. (*Buongiorno! Mi chiamo Sophie.*) Je suis frança
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
-
-**Dialogue 2 :** 1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
-
-**Texte :**
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
 1. Elle s'appelle Sophie.
 2. Non, elle est française.

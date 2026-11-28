@@ -208,7 +208,7 @@ je vais · tu vas · il / elle / on va · nous allons · vous allez · ils / ell
 
 🎧 [06-exercices.mp3](../../audio/french-only/05-en-ville/06-exercices.mp3)
 
-Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin.
+Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice.
 
 ### Exercice 1 — Les nombres
 
@@ -227,6 +227,15 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 3. quatre-vingt-dix-huit
 4. soixante et onze
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
+
+b) 1. 76 · 2. 84 · 3. 98 · 4. 71
+
+</details>
+
 ### Exercice 2 — Au, à la, à l' ou aux ?
 
 1. Je vais ___ banque.
@@ -236,6 +245,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. Ils vont ___ toilettes.
 6. Vous allez ___ hôpital ?
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
+
+</details>
+
 ### Exercice 3 — Le verbe aller
 
 1. Je ___ à la poste.
@@ -244,6 +260,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 4. Tu ___ où ?
 5. Vous ___ bien ?
 6. Marie ___ chez le médecin.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
+
+</details>
 
 ### Exercice 4 — Le futur proche
 
@@ -255,6 +278,17 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 4. Ils regardent un film.
 5. Elle ne travaille pas.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Je vais manger au restaurant.
+2. Nous allons visiter le musée.
+3. Tu vas faire les courses ?
+4. Ils vont regarder un film.
+5. Elle ne va pas travailler.
+
+</details>
+
 ### Exercice 5 — Traduis en français
 
 1. (*Mi scusi, dov'è la farmacia?*)
@@ -264,41 +298,8 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. (*Domani visiteremo il museo.*)
 6. (*Il parco è lontano? No, è a cinque minuti a piedi.*)
 
-### Exercice 6 — Écriture
-
-**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? Utilise **près de**, **à côté de** et **en face de**.
-
-**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche.
-
-Lis à voix haute ce que tu as écrit.
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions</b></summary>
-
-**Exercice 1**
-
-a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
-
-b) 1. 76 · 2. 84 · 3. 98 · 4. 71
-
-**Exercice 2**
-
-1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
-
-**Exercice 3**
-
-1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
-
-**Exercice 4**
-
-1. Je vais manger au restaurant.
-2. Nous allons visiter le musée.
-3. Tu vas faire les courses ?
-4. Ils vont regarder un film.
-5. Elle ne va pas travailler.
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Excusez-moi, où est la pharmacie ?
 2. Allez tout droit, puis tournez à droite.
@@ -307,13 +308,28 @@ b) 1. 76 · 2. 84 · 3. 98 · 4. 71
 5. Demain, nous allons visiter le musée.
 6. Le parc est loin ? — Non, c'est à cinq minutes à pied.
 
-**Exercice 6 — exemple**
+</details>
+
+### Exercice 6 — Écriture
+
+**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? Utilise **près de**, **à côté de** et **en face de**.
+
+**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche.
+
+Lis à voix haute ce que tu as écrit.
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple**
 
 a) J'habite dans un quartier calme, près de la gare. Dans ma rue, il y a une boulangerie et une pharmacie. La pharmacie est à côté de la boulangerie. En face de chez moi, il y a un petit parc. Le supermarché est un peu loin, à dix minutes à pied. Le samedi, il y a un marché sur la place, en face de l'église.
 
 b) Samedi matin, je vais faire les courses au marché. L'après-midi, je vais visiter un musée avec mon ami Luca. Le soir, nous allons manger au restaurant. Dimanche, je vais me reposer. Je ne vais pas travailler !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -356,6 +372,13 @@ Pour chaque texte :
 5. Le musée est loin : à une heure à pied.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
+
+</details>
+
 <!-- audio:listen 09-le-programme-du-week-end | Emma=f; Hugo=m -->
 ### Dialogue 2 — Le programme du week-end
 
@@ -382,6 +405,13 @@ Pour chaque texte :
 5. Dimanche soir, Hugo va manger chez ses parents.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
+
+</details>
+
 <!-- audio:listen 10-mon-quartier -->
 ### Texte — Mon quartier
 
@@ -402,13 +432,7 @@ Je m'appelle Sofia. Je suis italienne, et j'habite à Bordeaux, dans le quartier
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
-
-**Dialogue 2 :** 1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle habite à Bordeaux.
 2. Il y a une boulangerie, une pharmacie et un petit restaurant.

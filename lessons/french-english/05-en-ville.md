@@ -228,7 +228,7 @@ je vais · tu vas · il / elle / on va · nous allons · vous allez · ils / ell
 
 🎧 [06-exercices.mp3](../../audio/french-english/05-en-ville/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Write your answers without looking at the text, then check them against the solutions at the end.*)
+Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Write your answers without looking at the text, then check them against the solution below each exercise.*)
 
 ### Exercice 1 — Les nombres (*Exercise 1 — Numbers*)
 
@@ -247,6 +247,15 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 3. quatre-vingt-dix-huit
 4. soixante et onze
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
+
+b) 1. 76 · 2. 84 · 3. 98 · 4. 71
+
+</details>
+
 ### Exercice 2 — Au, à la, à l' ou aux ? (*Exercise 2 — **Au**, **à la**, **à l'** or **aux**?*)<!-- en: Exercise 2 — The word for to, with the article. -->
 
 1. Je vais ___ banque.
@@ -256,6 +265,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. Ils vont ___ toilettes.
 6. Vous allez ___ hôpital ?
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
+
+</details>
+
 ### Exercice 3 — Le verbe aller (*Exercise 3 — The verb to go*)
 
 1. Je ___ à la poste.
@@ -264,6 +280,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 4. Tu ___ où ?
 5. Vous ___ bien ?
 6. Marie ___ chez le médecin.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
+
+</details>
 
 ### Exercice 4 — Le futur proche (*Exercise 4 — The near future*)
 
@@ -275,6 +298,17 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 4. Ils regardent un film.
 5. Elle ne travaille pas.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Je vais manger au restaurant.
+2. Nous allons visiter le musée.
+3. Tu vas faire les courses ?
+4. Ils vont regarder un film.
+5. Elle ne va pas travailler.
+
+</details>
+
 ### Exercice 5 — Traduis en français (*Exercise 5 — Translate into French*)
 
 1. (*Excuse me, where is the pharmacy?*)
@@ -284,41 +318,8 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 5. (*Tomorrow we're going to visit the museum.*)
 6. (*Is the park far? No, it's five minutes on foot.*)
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
-
-**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Describe your neighborhood in six to eight sentences: what is there? Where are the places?*) Utilise **près de**, **à côté de** et **en face de**. (*Use **près de**, **à côté de** and **en face de**.*)<!-- en: Use the words for near, next to, and across from. -->
-
-**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Write what you're going to do this weekend, in five sentences, using the near future.*)
-
-Lis à voix haute ce que tu as écrit. (*Read out loud what you wrote.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Exercice 1**
-
-a) 1. soixante-treize · 2. quatre-vingts · 3. quatre-vingt-huit · 4. quatre-vingt-douze · 5. cent
-
-b) 1. 76 · 2. 84 · 3. 98 · 4. 71
-
-**Exercice 2**
-
-1. à la · 2. au · 3. à l' · 4. au · 5. aux · 6. à l'
-
-**Exercice 3**
-
-1. vais · 2. allons · 3. vont · 4. vas · 5. allez · 6. va
-
-**Exercice 4**
-
-1. Je vais manger au restaurant.
-2. Nous allons visiter le musée.
-3. Tu vas faire les courses ?
-4. Ils vont regarder un film.
-5. Elle ne va pas travailler.
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Excusez-moi, où est la pharmacie ?
 2. Allez tout droit, puis tournez à droite.
@@ -327,13 +328,28 @@ b) 1. 76 · 2. 84 · 3. 98 · 4. 71
 5. Demain, nous allons visiter le musée.
 6. Le parc est loin ? — Non, c'est à cinq minutes à pied.
 
-**Exercice 6 — exemple** (*example*)
+</details>
+
+### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+
+**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Describe your neighborhood in six to eight sentences: what is there? Where are the places?*) Utilise **près de**, **à côté de** et **en face de**. (*Use **près de**, **à côté de** and **en face de**.*)<!-- en: Use the words for near, next to, and across from. -->
+
+**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Write what you're going to do this weekend, in five sentences, using the near future.*)
+
+Lis à voix haute ce que tu as écrit. (*Read out loud what you wrote.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple** (*example*)
 
 a) J'habite dans un quartier calme, près de la gare. Dans ma rue, il y a une boulangerie et une pharmacie. La pharmacie est à côté de la boulangerie. En face de chez moi, il y a un petit parc. Le supermarché est un peu loin, à dix minutes à pied. Le samedi, il y a un marché sur la place, en face de l'église.
 
 b) Samedi matin, je vais faire les courses au marché. L'après-midi, je vais visiter un musée avec mon ami Luca. Le soir, nous allons manger au restaurant. Dimanche, je vais me reposer. Je ne vais pas travailler !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -384,6 +400,13 @@ Pour chaque texte : (*For each text:*)
 5. Le musée est loin : à une heure à pied. (*The museum is far: an hour on foot.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
+
+</details>
+
 <!-- audio:listen 09-le-programme-du-week-end | Emma=f; Hugo=m -->
 ### Dialogue 2 — Le programme du week-end (*Dialogue 2 — Weekend plans*)
 
@@ -410,6 +433,13 @@ Pour chaque texte : (*For each text:*)
 5. Dimanche soir, Hugo va manger chez ses parents. (*On Sunday evening, Hugo is going to eat at his parents' place.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
+
+</details>
+
 <!-- audio:listen 10-mon-quartier -->
 ### Texte — Mon quartier (*Text — My neighborhood*)
 
@@ -430,13 +460,7 @@ Je m'appelle Sofia. (*My name is Sofia.*) Je suis italienne, et j'habite à Bord
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il y a une église · 3. vrai · 4. vrai · 5. faux, c'est à dix minutes à pied
-
-**Dialogue 2 :** 1. vrai · 2. vrai · 3. faux, il va étudier · 4. vrai · 5. faux, il va manger au restaurant avec ses parents
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle habite à Bordeaux.
 2. Il y a une boulangerie, une pharmacie et un petit restaurant.

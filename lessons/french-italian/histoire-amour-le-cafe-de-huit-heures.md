@@ -95,6 +95,13 @@ Claire sourit. (*Claire sorride.*) Toute la journée, à la pharmacie, elle pens
 5. Normalement, Thomas prend son café à huit heures. (*Di solito Thomas prende il caffè alle otto.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, elle travaille dans une pharmacie · 2. vrai · 3. faux, il pleut · 4. vrai · 5. faux, normalement, il prend son café à sept heures et demie
+
+</details>
+
 <!-- audio:listen 03-chapitre-2 | Narration=m; Claire=f; Simone=f -->
 ### Chapitre 2 — Les petits papiers (*Capitolo 2 — I bigliettini*)
 
@@ -124,6 +131,17 @@ Le vendredi, il y a encore un papier. (*Il venerdì c'è ancora un biglietto.*) 
 5. Où et à quelle heure est le rendez-vous, samedi soir ? (*Dove e a che ora è l'appuntamento, sabato sera?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Il y a une serviette en papier, avec deux phrases de Thomas.
+2. Il vient à sept heures et demie.
+3. Simone donne les papiers à Thomas.
+4. Elle aime le jazz.
+5. Le rendez-vous est au parc, devant la grande porte, à vingt heures.
+
+</details>
+
 <!-- audio:listen 04-chapitre-3 | Narration=m; Claire=f; Sophie=f -->
 ### Chapitre 3 — Le marché du samedi (*Capitolo 3 — Il mercato del sabato*)
 
@@ -152,6 +170,13 @@ Le soir, Claire ne va pas au concert. (*La sera Claire non va al concerto.*) Ell
 4. Claire va parler avec Thomas. (*Claire va a parlare con Thomas.*)
 5. Samedi soir, Claire va au concert. (*Sabato sera Claire va al concerto.*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, elle fait les courses avec sa sœur, Sophie · 2. vrai · 3. vrai · 4. faux, elle rentre chez elle · 5. faux, elle reste chez elle
+
+</details>
 
 <!-- audio:listen 05-chapitre-4 | Narration=m; Claire=f; Thomas=m; Zoé=f; Simone=f -->
 ### Chapitre 4 — Un parapluie pour deux (*Capitolo 4 — Un ombrello per due*)
@@ -191,6 +216,18 @@ Thomas prend un stylo, et il écrit sur la serviette : « Samedi, il y a un autr
 6. À ton avis, qui est très contente à la fin de l'histoire ? (*Secondo te, chi è molto contenta alla fine della storia?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Thomas et sa nièce, Zoé, arrivent à la pharmacie.
+2. Parce que sa nièce est malade.
+3. C'est Julie, la sœur de Thomas.
+4. Il y a deux cafés, deux croissants et une serviette en papier.
+5. Elle écrit : « Oui. »
+6. Claire et Thomas, bien sûr ! Et Simone aussi.
+
+</details>
+
 ---
 
 <!-- audio:repeat 06-ecriture -->
@@ -208,30 +245,9 @@ Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scrit
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Chapitre 1 :** 1. faux, elle travaille dans une pharmacie · 2. vrai · 3. faux, il pleut · 4. vrai · 5. faux, normalement, il prend son café à sept heures et demie
-
-**Chapitre 2 :**
-
-1. Il y a une serviette en papier, avec deux phrases de Thomas.
-2. Il vient à sept heures et demie.
-3. Simone donne les papiers à Thomas.
-4. Elle aime le jazz.
-5. Le rendez-vous est au parc, devant la grande porte, à vingt heures.
-
-**Chapitre 3 :** 1. faux, elle fait les courses avec sa sœur, Sophie · 2. vrai · 3. vrai · 4. faux, elle rentre chez elle · 5. faux, elle reste chez elle
-
-**Chapitre 4 :**
-
-1. Thomas et sa nièce, Zoé, arrivent à la pharmacie.
-2. Parce que sa nièce est malade.
-3. C'est Julie, la sœur de Thomas.
-4. Il y a deux cafés, deux croissants et une serviette en papier.
-5. Elle écrit : « Oui. »
-6. Claire et Thomas, bien sûr ! Et Simone aussi.
-
-**Après l'histoire — exemple** (*esempio*)
+**Exemple** (*esempio*)
 
 a) Chaque matin, Claire prend son café chez Simone. Un mardi, elle rencontre Thomas, et il donne son parapluie à Claire. Après, il y a des petits papiers sur la table. Au marché, Claire voit Thomas avec une femme, et elle ne va pas au concert. Mais la femme, c'est la sœur de Thomas, et à la fin, Claire et Thomas sont amoureux.
 

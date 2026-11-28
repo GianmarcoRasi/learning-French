@@ -249,7 +249,7 @@ je fais · tu fais · il / elle / on fait · nous faisons · vous faites · ils 
 
 🎧 [06-exercices.mp3](../../audio/french-english/04-ma-journee/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Get a pen and paper.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Write the answers without looking at the text, then check them against the solutions at the end.*)
+Prends une feuille et un stylo. (*Get a pen and paper.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Write the answers without looking at the text, then check them against the solution below each exercise.*)
 
 ### Exercice 1 — Les nombres (*Exercise 1 — Numbers*)
 
@@ -262,6 +262,13 @@ Prends une feuille et un stylo. (*Get a pen and paper.*) Écris les réponses sa
 5. (*fifty-one*)
 6. (*sixty-eight*)
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vingt et un · 2. vingt-sept · 3. trente-trois · 4. quarante-quatre · 5. cinquante et un · 6. soixante-huit
+
+</details>
+
 ### Exercice 2 — Quelle heure est-il ? (*Exercise 2 — What time is it?*)
 
 Écris l'heure en lettres. (*Write the time out in words.*)
@@ -272,6 +279,18 @@ Prends une feuille et un stylo. (*Get a pen and paper.*) Écris les réponses sa
 4. 1 h 45
 5. 12 h 00
 6. 4 h 20
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Il est sept heures.
+2. Il est neuf heures et quart. (ou : Il est neuf heures quinze.)
+3. Il est dix heures et demie. (ou : Il est dix heures trente.)
+4. Il est deux heures moins le quart. (ou : Il est une heure quarante-cinq.)
+5. Il est midi. (ou : Il est douze heures.)
+6. Il est quatre heures vingt.
+
+</details>
 
 ### Exercice 3 — Les verbes pronominaux (*Exercise 3 — Reflexive verbs*)
 
@@ -284,6 +303,13 @@ Complète avec le verbe au présent. (*Fill in the blank with the verb in the pr
 5. Vous ___ comment ? — s'appeler
 6. Elles ___ vite. — s'habiller
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. me réveille · 2. te lèves · 3. se couche · 4. nous reposons · 5. vous appelez · 6. s'habillent
+
+</details>
+
 ### Exercice 4 — Le verbe faire (*Exercise 4 — The verb "to do, to make"*)
 
 1. Qu'est-ce que tu ___ ce soir ?
@@ -292,6 +318,13 @@ Complète avec le verbe au présent. (*Fill in the blank with the verb in the pr
 4. Je ___ la cuisine.
 5. Vous ___ du sport ?
 6. Ma sœur ne ___ pas le ménage.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. fais · 2. faisons · 3. font · 4. fais · 5. faites · 6. fait
+
+</details>
 
 ### Exercice 5 — Traduis en français (*Exercise 5 — Translate into French*)
 
@@ -302,40 +335,8 @@ Complète avec le verbe au présent. (*Fill in the blank with the verb in the pr
 5. (*On Sundays we don't work: we rest.*)
 6. (*The train is at 6:40 PM.*)
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
-
-**a)** Raconte ta journée en huit à dix phrases : à quelle heure tu te réveilles, tu te lèves, tu travailles ou tu étudies, tu manges et tu te couches. (*Describe your day in eight to ten sentences: what time you wake up, get up, work or study, eat and go to bed.*)
-
-**b)** Écris ta semaine : qu'est-ce que tu fais le lundi, le mardi… et le week-end ? (*Write about your week: what do you do on Mondays, on Tuesdays… and on weekends?*)
-
-Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Exercice 1**
-
-1. vingt et un · 2. vingt-sept · 3. trente-trois · 4. quarante-quatre · 5. cinquante et un · 6. soixante-huit
-
-**Exercice 2**
-
-1. Il est sept heures.
-2. Il est neuf heures et quart. (ou : Il est neuf heures quinze.)
-3. Il est dix heures et demie. (ou : Il est dix heures trente.)
-4. Il est deux heures moins le quart. (ou : Il est une heure quarante-cinq.)
-5. Il est midi. (ou : Il est douze heures.)
-6. Il est quatre heures vingt.
-
-**Exercice 3**
-
-1. me réveille · 2. te lèves · 3. se couche · 4. nous reposons · 5. vous appelez · 6. s'habillent
-
-**Exercice 4**
-
-1. fais · 2. faisons · 3. font · 4. fais · 5. faites · 6. fait
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Quelle heure est-il ? — Il est trois heures et demie.
 2. Je me lève à sept heures moins le quart.
@@ -344,13 +345,28 @@ Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
 5. Le dimanche, nous ne travaillons pas : nous nous reposons. (ou : Le dimanche, on ne travaille pas : on se repose.)
 6. Le train est à dix-huit heures quarante.
 
-**Exercice 6 — exemple** (*example*)
+</details>
+
+### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+
+**a)** Raconte ta journée en huit à dix phrases : à quelle heure tu te réveilles, tu te lèves, tu travailles ou tu étudies, tu manges et tu te couches. (*Describe your day in eight to ten sentences: what time you wake up, get up, work or study, eat and go to bed.*)
+
+**b)** Écris ta semaine : qu'est-ce que tu fais le lundi, le mardi… et le week-end ? (*Write about your week: what do you do on Mondays, on Tuesdays… and on weekends?*)
+
+Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple** (*example*)
 
 a) Je me réveille à sept heures, mais je me lève à sept heures et quart. Je me lave et je m'habille. Je travaille dans un bureau, de neuf heures à cinq heures et demie. À une heure, je mange avec mes collègues. Le soir, je fais la cuisine et je regarde la télévision. Je me couche à onze heures.
 
 b) Le lundi et le mercredi, je fais du sport. Le mardi, j'étudie le français. Le jeudi, je mange avec ma sœur. Le vendredi soir, je me repose. Le samedi, je fais les courses et le ménage. Le dimanche, je fais une promenade avec mes amis.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -399,6 +415,13 @@ Pour chaque texte : (*For each text:*)
 5. Ils ont rendez-vous devant le cinéma. (*They're meeting in front of the movie theater.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, elle est libre l'après-midi · 3. vrai · 4. faux, ils regardent le film à seize heures trente · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-la-gare | Voyageur=m; Employée=f -->
 ### Dialogue 2 — À la gare (*Dialogue 2 — At the train station*)
 
@@ -426,6 +449,13 @@ Pour chaque texte : (*For each text:*)
 5. Le train arrive à Bordeaux à minuit et demi. (*The train gets to Bordeaux at twelve thirty at night.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, il prend le train demain matin · 2. vrai · 3. vrai · 4. vrai · 5. faux, il arrive à midi et demi
+
+</details>
+
 <!-- audio:listen 10-la-journee-de-thomas -->
 ### Texte — La journée de Thomas (*Text — Thomas's day*)
 
@@ -446,13 +476,7 @@ Je m'appelle Thomas. (*My name is Thomas.*) J'ai trente-quatre ans, et je suis b
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, elle est libre l'après-midi · 3. vrai · 4. faux, ils regardent le film à seize heures trente · 5. vrai
-
-**Dialogue 2 :** 1. faux, il prend le train demain matin · 2. vrai · 3. vrai · 4. vrai · 5. faux, il arrive à midi et demi
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Il a trente-quatre ans.
 2. Il se lève à trois heures du matin.

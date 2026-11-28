@@ -200,7 +200,7 @@ je parle · tu parles · il / elle parle · nous parlons · vous parlez · ils /
 
 🎧 [06-exercices.mp3](../../audio/french-only/03-ma-famille/06-exercices.mp3)
 
-Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin.
+Prends une feuille et un stylo. Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice.
 
 ### Exercice 1 — Les possessifs
 
@@ -220,6 +220,15 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 3. Tom et ___ enfants. — il
 4. Tu habites avec ___ grand-mère ? — tu
 
+<details>
+<summary><b>Solution</b></summary>
+
+a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
+
+b) 1. ton · 2. son · 3. ses · 4. ta
+
+</details>
+
 ### Exercice 2 — Conjugue le verbe
 
 1. Je ___ français. — parler
@@ -228,6 +237,13 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 4. Vous ___ où ? — travailler
 5. Ils ___ le français. — étudier
 6. Elle ___ la télévision. — regarder
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
+
+</details>
 
 ### Exercice 3 — La forme négative
 
@@ -240,6 +256,18 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. J'ai un frère.
 6. Elle a des enfants.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Je ne parle pas anglais.
+2. Je n'habite pas à Paris.
+3. Il n'est pas italien.
+4. Nous n'aimons pas le thé.
+5. Je n'ai pas de frère.
+6. Elle n'a pas d'enfants.
+
+</details>
+
 ### Exercice 4 — Est-ce que… ?
 
 Écris les questions avec **est-ce que**.
@@ -248,6 +276,16 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 2. Vous avez des enfants.
 3. Il travaille ici.
 4. Elles aiment le chocolat.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Est-ce que tu habites à Rome ?
+2. Est-ce que vous avez des enfants ?
+3. Est-ce qu'il travaille ici ?
+4. Est-ce qu'elles aiment le chocolat ?
+
+</details>
 
 ### Exercice 5 — Traduis en français
 
@@ -258,45 +296,8 @@ Prends une feuille et un stylo. Écris les réponses sans regarder le texte, pui
 5. (*Non ho figli.*)
 6. (*Chi è? È mio fratello.*)
 
-### Exercice 6 — Écriture
-
-**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment.
-
-**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas.
-
-Lis à voix haute ce que tu as écrit.
-<!-- /audio -->
-
 <details>
-<summary><b>Solutions</b></summary>
-
-**Exercice 1**
-
-a) 1. mon · 2. ma · 3. mes · 4. ma · 5. mes · 6. mon
-
-b) 1. ton · 2. son · 3. ses · 4. ta
-
-**Exercice 2**
-
-1. parle · 2. habitons · 3. aimes · 4. travaillez · 5. étudient · 6. regarde
-
-**Exercice 3**
-
-1. Je ne parle pas anglais.
-2. Je n'habite pas à Paris.
-3. Il n'est pas italien.
-4. Nous n'aimons pas le thé.
-5. Je n'ai pas de frère.
-6. Elle n'a pas d'enfants.
-
-**Exercice 4**
-
-1. Est-ce que tu habites à Rome ?
-2. Est-ce que vous avez des enfants ?
-3. Est-ce qu'il travaille ici ?
-4. Est-ce qu'elles aiment le chocolat ?
-
-**Exercice 5**
+<summary><b>Solution</b></summary>
 
 1. Ma sœur étudie l'anglais.
 2. Je n'habite pas à Milan.
@@ -305,13 +306,28 @@ b) 1. ton · 2. son · 3. ses · 4. ta
 5. Je n'ai pas d'enfants.
 6. Qui est-ce ? — C'est mon frère.
 
-**Exercice 6 — exemple**
+</details>
+
+### Exercice 6 — Écriture
+
+**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment.
+
+**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas.
+
+Lis à voix haute ce que tu as écrit.
+
+<details>
+<summary><b>Solution</b></summary>
+
+**Exemple**
 
 a) Mon père s'appelle Luigi. Il travaille dans une banque. Ma mère s'appelle Anna. Elle ne travaille pas. Mes parents habitent à Florence. J'ai une sœur, Chiara. Elle étudie la médecine à Bologne. Elle aime beaucoup la musique.
 
 b) J'aime le café, la mer, le cinéma, le chocolat et voyager. Je n'aime pas le thé, la pluie, le football, la télévision et travailler le dimanche.
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -356,6 +372,13 @@ Pour chaque texte :
 5. La mère de Léa travaille dans un hôpital.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
+
+</details>
+
 <!-- audio:listen 09-une-enquete | Enquêtrice=f; M. Lambert=m -->
 ### Dialogue 2 — Une enquête
 
@@ -385,6 +408,13 @@ Pour chaque texte :
 5. Le soir, ils écoutent la radio.
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-la-famille-d-ines -->
 ### Texte — La famille d'Inès
 
@@ -405,13 +435,7 @@ Je m'appelle Inès. J'ai seize ans, et j'habite à Marseille avec ma famille. Mo
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions</b></summary>
-
-**Dialogue 1 :** 1. faux, ils habitent à Lyon · 2. faux, c'est son cousin · 3. vrai · 4. vrai · 5. faux, elle est à la retraite
-
-**Dialogue 2 :** 1. vrai · 2. faux, il a deux enfants · 3. vrai · 4. faux, elle n'aime pas le football · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle a seize ans.
 2. Elle habite à Marseille.

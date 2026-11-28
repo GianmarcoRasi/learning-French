@@ -215,7 +215,7 @@ je suis · tu es · il / elle est · nous sommes · vous êtes · ils / elles so
 
 🎧 [06-exercices.mp3](../../audio/french-english/01-bonjour/06-exercices.mp3)
 
-Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec les solutions à la fin. (*Write the answers without looking at the text, then check them against the solutions at the end.*)
+Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les réponses sans regarder le texte, puis vérifie avec la solution, sous chaque exercice. (*Write the answers without looking at the text, then check them against the solution below each exercise.*)
 
 ### Exercice 1 — Traduis en français (*Exercise 1 — Translate into French*)
 
@@ -228,6 +228,20 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 7. (*Thank you very much! You're welcome.*)
 8. (*Goodbye, see you tomorrow!*)
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. Bonsoir, madame.
+2. Salut ! Ça va ? — ou : Comment ça va ?
+3. Je m'appelle Emma, je suis américaine.
+4. Vous êtes français ?
+5. Elle est de Lyon.
+6. Nous sommes à Paris.
+7. Merci beaucoup ! — De rien.
+8. Au revoir, à demain !
+
+</details>
+
 ### Exercice 2 — Complète avec le verbe être (*Exercise 2 — Fill in the verb to be*)
 
 1. Je ___ italien.
@@ -239,6 +253,13 @@ Prends une feuille et un stylo. (*Get a sheet of paper and a pen.*) Écris les r
 7. Anna et Sophie ___ à Paris.
 8. Il ___ de Turin.
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
+
+</details>
+
 ### Exercice 3 — Tu ou vous ? (*Exercise 3 — **Tu** or **vous**?*)<!-- en: Exercise 3 — Informal or formal you? -->
 
 Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris comment tu demandes son nom à la personne. (*For each situation, write whether you use **tu** or **vous**. Then write how you ask the person's name.*)<!-- en: For each situation, write whether you use the informal or the formal you. Then write how you ask the person's name. -->
@@ -248,6 +269,17 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 3. Le réceptionniste d'un hôtel. (*A hotel receptionist.*)
 4. Un enfant, au parc. (*A child, at the park.*)
 5. Deux enfants ensemble, au parc. (*Two children together, at the park.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. tu — Comment tu t'appelles ?
+2. vous — Comment vous appelez-vous ?
+3. vous — Comment vous appelez-vous ?
+4. tu — Comment tu t'appelles ?
+5. vous, parce que ce sont deux personnes (*vous, because there are two people*) — Comment vous appelez-vous ?
+
+</details>
 
 ### Exercice 4 — Masculin et féminin (*Exercise 4 — Masculine and feminine*)
 
@@ -260,6 +292,13 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 5. américain → ___ (*American*)
 6. anglais → ___ (*English*)
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
+
+</details>
+
 ### Exercice 5 — Écriture (*Exercise 5 — Writing*)
 
 **a)** Écris cinq ou six phrases pour te présenter : salue, dis comment tu t'appelles, ta nationalité, d'où tu viens, où tu habites, et dis au revoir. (*Write five or six sentences to introduce yourself: say hello, say your name, your nationality, where you're from, where you live, and say goodbye.*)
@@ -267,39 +306,11 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 **b)** Écris un petit dialogue formel, de six à huit répliques. Tu arrives le soir dans un hôtel, à Paris. (*Write a short formal dialogue, six to eight lines long. You arrive at a hotel in Paris in the evening.*) Tu dis bonsoir, le réceptionniste te demande ton nom et ta nationalité, puis vous vous dites au revoir. (*You say good evening, the receptionist asks your name and your nationality, then you say goodbye to each other.*)
 
 Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
-<!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
+<summary><b>Solution</b></summary>
 
-**Exercice 1**
-
-1. Bonsoir, madame.
-2. Salut ! Ça va ? — ou : Comment ça va ?
-3. Je m'appelle Emma, je suis américaine.
-4. Vous êtes français ?
-5. Elle est de Lyon.
-6. Nous sommes à Paris.
-7. Merci beaucoup ! — De rien.
-8. Au revoir, à demain !
-
-**Exercice 2**
-
-1. suis · 2. es · 3. est · 4. sommes · 5. êtes · 6. sont · 7. sont · 8. est
-
-**Exercice 3**
-
-1. tu — Comment tu t'appelles ?
-2. vous — Comment vous appelez-vous ?
-3. vous — Comment vous appelez-vous ?
-4. tu — Comment tu t'appelles ?
-5. vous, parce que ce sont deux personnes (*vous, because there are two people*) — Comment vous appelez-vous ?
-
-**Exercice 4**
-
-1. italienne · 2. française · 3. espagnole · 4. allemande · 5. américaine · 6. anglaise
-
-**Exercice 5 — exemple** (*example*)
+**Exemple** (*example*)
 
 a) Bonjour ! Je m'appelle Emma. Je suis américaine. Je suis de Boston, mais j'habite à New York. Au revoir et à bientôt !
 
@@ -313,6 +324,8 @@ b)
 - Merci beaucoup. Bonne nuit, monsieur !
 
 </details>
+
+<!-- /audio -->
 
 ---
 
@@ -364,6 +377,13 @@ Pour chaque texte : (*For each text:*)
 5. Léa et Marco sont étudiants. (*Léa and Marco are students.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
+
+</details>
+
 <!-- audio:listen 09-a-l-hotel | Réceptionniste=f; M. Rossi=m -->
 ### Dialogue 2 — À l'hôtel (*Dialogue 2 — At the hotel*)
 
@@ -391,6 +411,13 @@ Pour chaque texte : (*For each text:*)
 5. La réceptionniste et monsieur Rossi utilisent **vous**. (*The receptionist and Mister Rossi use **vous**.*)<!-- en: The receptionist and Mister Rossi use the formal you. -->
 <!-- /audio -->
 
+<details>
+<summary><b>Solution</b></summary>
+
+1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
+
+</details>
+
 <!-- audio:listen 10-je-me-presente -->
 ### Texte — Je me présente (*Text — About me*)
 
@@ -410,13 +437,7 @@ Bonjour ! Je m'appelle Sophie. (*Hello! My name is Sophie.*) Je suis française.
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Solutions</i>)</b></summary>
-
-**Dialogue 1 :** 1. vrai · 2. faux, il est italien · 3. vrai · 4. faux, il habite à Paris · 5. vrai
-
-**Dialogue 2 :** 1. faux, c'est le soir : « bonsoir » · 2. vrai · 3. faux, il est de Naples · 4. vrai · 5. vrai
-
-**Texte :**
+<summary><b>Solution</b></summary>
 
 1. Elle s'appelle Sophie.
 2. Non, elle est française.

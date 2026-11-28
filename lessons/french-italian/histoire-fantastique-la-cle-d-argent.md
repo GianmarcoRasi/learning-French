@@ -89,6 +89,13 @@ Mais Rose regarde la clé, et elle sourit. (*Ma Rose guarda la chiave, e sorride
 5. La grand-mère explique le secret de la clé. (*La nonna spiega il segreto della chiave.*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, elle habite à Paris avec ses parents · 2. vrai · 3. faux, il pleut · 4. vrai · 5. faux, elle dit : « Je ne sais pas. »
+
+</details>
+
 <!-- audio:listen 03-chapitre-2 | Narration=m; Nina=f; Pacha=m -->
 ### Chapitre 2 — La porte dans le mur (*Capitolo 2 — La porta nel muro*)
 
@@ -116,6 +123,17 @@ Derrière le mur, il n'y a pas le village. (*Dietro il muro non c'è il paese.*)
 4. Combien de lunes est-ce qu'il y a dans le ciel ? (*Quante lune ci sono nel cielo?*)
 5. Comment s'appelle le chat ? (*Come si chiama il gatto?*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Elle va dans le jardin à minuit.
+2. Elle est bleue.
+3. Il y a une forêt.
+4. Il y a deux lunes.
+5. Il s'appelle Pacha.
+
+</details>
 
 <!-- audio:listen 04-chapitre-3 | Narration=m; Nina=f; Pacha=m; Reine=f -->
 ### Chapitre 3 — La reine de la forêt (*Capitolo 3 — La regina della foresta*)
@@ -145,6 +163,13 @@ Ils arrivent sur une place, entre deux grands arbres. (*Arrivano su una piazza, 
 4. Nina connaît les yeux de la reine. (*Nina conosce gli occhi della regina.*)
 5. La reine dit : « Dans la forêt, tout le monde est vieux. » (*La regina dice: "Nella foresta tutti sono vecchi."*)
 <!-- /audio -->
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. faux, c'est très calme · 2. vrai · 3. faux, elle a une robe bleue · 4. vrai · 5. faux, dans la forêt, tout le monde est jeune
+
+</details>
 
 <!-- audio:listen 05-chapitre-4 | Narration=m; Nina=f; Reine=f; Grand-mère=f -->
 ### Chapitre 4 — La rivière chante (*Capitolo 4 — Il fiume canta*)
@@ -176,6 +201,18 @@ Rose ne répond pas. (*Rose non risponde.*) Elle sourit. (*Sorride.*) Et dans se
 6. À ton avis, qui est la reine ? (*Secondo te, chi è la regina?*)
 <!-- /audio -->
 
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Il y a une grande porte en argent.
+2. L'eau arrive, et la rivière chante.
+3. Nina va garder la clé.
+4. Elle se réveille dans son lit.
+5. Il y a une petite feuille bleue.
+6. C'est Rose, la grand-mère de Nina !
+
+</details>
+
 ---
 
 <!-- audio:repeat 06-ecriture -->
@@ -193,30 +230,9 @@ Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scrit
 <!-- /audio -->
 
 <details>
-<summary><b>Solutions (<i>Soluzioni</i>)</b></summary>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Chapitre 1 :** 1. faux, elle habite à Paris avec ses parents · 2. vrai · 3. faux, il pleut · 4. vrai · 5. faux, elle dit : « Je ne sais pas. »
-
-**Chapitre 2 :**
-
-1. Elle va dans le jardin à minuit.
-2. Elle est bleue.
-3. Il y a une forêt.
-4. Il y a deux lunes.
-5. Il s'appelle Pacha.
-
-**Chapitre 3 :** 1. faux, c'est très calme · 2. vrai · 3. faux, elle a une robe bleue · 4. vrai · 5. faux, dans la forêt, tout le monde est jeune
-
-**Chapitre 4 :**
-
-1. Il y a une grande porte en argent.
-2. L'eau arrive, et la rivière chante.
-3. Nina va garder la clé.
-4. Elle se réveille dans son lit.
-5. Il y a une petite feuille bleue.
-6. C'est Rose, la grand-mère de Nina !
-
-**Après l'histoire — exemple** (*esempio*)
+**Exemple** (*esempio*)
 
 a) Nina passe le week-end chez sa grand-mère. Dans le grenier, elle trouve une clé d'argent. À minuit, elle ouvre une porte dans le mur du jardin. Derrière la porte, il y a une forêt magique. Avec la clé, Nina ouvre la porte de la rivière, et la rivière chante.
 
