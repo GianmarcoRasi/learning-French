@@ -195,33 +195,6 @@ D'autres verbes pour raconter ta journée :
 - **Vous faites la cuisine ?**
 <!-- /audio -->
 
-#### Résumé : le verbe faire
-
-je fais · tu fais · il / elle / on fait · nous faisons · vous faites · ils / elles font
-
-#### Résumé : les verbes pronominaux
-
-| se réveiller | se lever |
-|---|---|
-| je me réveille | je me lève |
-| tu te réveilles | tu te lèves |
-| il / elle / on se réveille | il / elle / on se lève |
-| nous nous réveillons | nous nous levons |
-| vous vous réveillez | vous vous levez |
-| ils / elles se réveillent | ils / elles se lèvent |
-
-#### Résumé : l'heure
-
-| | |
-|---|---|
-| 8 h 00 | huit heures |
-| 8 h 15 | huit heures et quart |
-| 8 h 30 | huit heures et demie |
-| 8 h 45 | neuf heures moins le quart |
-| 8 h 50 | neuf heures moins dix |
-| 12 h 00 | midi |
-| 0 h 00 | minuit |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -327,26 +300,73 @@ Complète avec le verbe au présent.
 
 </details>
 
-### Exercice 6 — Écriture
+### Exercice 6 — Révision de la leçon
 
-**a)** Raconte ta journée en huit à dix phrases : à quelle heure tu te réveilles, tu te lèves, tu travailles ou tu étudies, tu manges et tu te couches.
+Cet exercice révise toute la leçon.
 
-**b)** Écris ta semaine : qu'est-ce que tu fais le lundi, le mardi… et le week-end ?
+**a)** Complète la journée de Claire. Écris les verbes au présent, et les heures en lettres.
 
-Lis à voix haute ce que tu as écrit.
+Le lundi, Claire ___ (se réveiller) à ___ (6 h 30). Elle ___ (se lever), elle ___ (se laver) et elle ___ (s'habiller). Son train est à ___ (7 h 45). Le soir, Claire et son mari ___ (faire) la cuisine. Ils ___ (se coucher) à ___ (23 h 00). Le samedi, Claire ne ___ (se lever) pas avant ___ (10 h 15) !
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple**
+se réveille · six heures et demie (ou : six heures trente) · se lève · se lave · s'habille · huit heures moins le quart (ou : sept heures quarante-cinq) · font · se couchent · vingt-trois heures (ou : onze heures) · se lève · dix heures et quart (ou : dix heures quinze)
 
-a) Je me réveille à sept heures, mais je me lève à sept heures et quart. Je me lave et je m'habille. Je travaille dans un bureau, de neuf heures à cinq heures et demie. À une heure, je mange avec mes collègues. Le soir, je fais la cuisine et je regarde la télévision. Je me couche à onze heures.
+</details>
 
-b) Le lundi et le mercredi, je fais du sport. Le mardi, j'étudie le français. Le jeudi, je mange avec ma sœur. Le vendredi soir, je me repose. Le samedi, je fais les courses et le ménage. Le dimanche, je fais une promenade avec mes amis.
+**b)** Calcule, et écris le résultat en lettres.
+
+1. 20 + 6 = ___
+2. 25 + 10 = ___
+3. 40 + 1 = ___
+4. 50 + 8 = ___
+5. 33 + 33 = ___
+6. 60 + 9 = ___
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. vingt-six · 2. trente-cinq · 3. quarante et un · 4. cinquante-huit · 5. soixante-six · 6. soixante-neuf
+
+</details>
+
+**c)** Les jours de la semaine : complète.
+
+1. Aujourd'hui, on est lundi. Demain, on est ___.
+2. Aujourd'hui, on est jeudi. Demain, on est ___.
+3. Aujourd'hui, on est samedi. Demain, on est ___.
+4. Le samedi et le dimanche, c'est le ___.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. mardi · 2. vendredi · 3. dimanche · 4. week-end
+
+</details>
+
+**d)** Traduis en français.
+
+1. (*Il venerdì faccio sport.*)
+2. (*Venerdì non lavoro.*)
+3. (*Che cosa fate nel fine settimana? Facciamo una passeggiata.*)
+4. (*A che ora vai a letto? A mezzanotte.*)
+5. (*Mia nonna ha sessantaquattro anni.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Le vendredi, je fais du sport.
+2. Vendredi, je ne travaille pas.
+3. Qu'est-ce que vous faites le week-end ? — Nous faisons une promenade. (ou : On fait une promenade.)
+4. Tu te couches à quelle heure ? — À minuit.
+5. Ma grand-mère a soixante-quatre ans.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md).
 
 ---
 

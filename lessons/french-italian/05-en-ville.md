@@ -184,41 +184,6 @@ Avec **de**, c'est comme avec **à** : **de** et **le** deviennent **du**, et **
 - **en face de l'hôpital** (*di fronte all'ospedale*)
 <!-- /audio -->
 
-#### Résumé : le verbe aller (*Riepilogo: il verbo andare*)
-
-<!-- bilingual -->
-| Français | Italiano |
-|---|---|
-| je vais | io vado |
-| tu vas | tu vai |
-| il / elle / on va | lui / lei va |
-| nous allons | noi andiamo |
-| vous allez | voi andate / Lei va |
-| ils / elles vont | loro vanno |
-<!-- /bilingual -->
-<!-- french-only
-je vais · tu vas · il / elle / on va · nous allons · vous allez · ils / elles vont
--->
-
-#### Résumé : à et de avec l'article (*Riepilogo: à e de con l'articolo*)
-
-| | le | la | l' | les |
-|---|---|---|---|---|
-| à | au | à la | à l' | aux |
-| de | du | de la | de l' | des |
-
-#### Résumé : les nombres (*Riepilogo: i numeri*)
-
-| | |
-|---|---|
-| 70 | soixante-dix |
-| 71 | soixante et onze |
-| 80 | quatre-vingts |
-| 81 | quatre-vingt-un |
-| 90 | quatre-vingt-dix |
-| 91 | quatre-vingt-onze |
-| 100 | cent |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -328,26 +293,73 @@ b) 1. 76 · 2. 84 · 3. 98 · 4. 71
 
 </details>
 
-### Exercice 6 — Écriture (*Esercizio 6 — Scrittura*)
+### Exercice 6 — Révision de la leçon (*Esercizio 6 — Ripasso della lezione*)
 
-**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Descrivi il tuo quartiere in sei-otto frasi: che cosa c'è? Dove sono i luoghi?*) Utilise **près de**, **à côté de** et **en face de**. (*Usa **près de**, **à côté de** e **en face de**.*)<!-- it: Usa le espressioni per dire vicino, accanto e di fronte. -->
+Cet exercice révise toute la leçon. (*Questo esercizio ripassa tutta la lezione.*)
 
-**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Scrivi che cosa farai questo fine settimana, in cinque frasi, con il futuro prossimo.*)
+**a)** Complète le texte avec le verbe **aller**, et avec **au**, **à la**, **à l'**, **aux**, **du**, **de la**, **de l'** ou **des**. (*Completa il testo con il verbo andare, e con la preposizione giusta, unita all'articolo.*)
 
-Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
+Ce samedi, je ___ ___ marché, et ma sœur ___ ___ banque. L'après-midi, nous ___ ___ musée. Le musée est à côté ___ parc, en face ___ église. Le soir, mes parents ___ ___ cinéma.
 
 <details>
 <summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Exemple** (*esempio*)
+vais au · va à la · allons au · du · de l' · vont au
 
-a) J'habite dans un quartier calme, près de la gare. Dans ma rue, il y a une boulangerie et une pharmacie. La pharmacie est à côté de la boulangerie. En face de chez moi, il y a un petit parc. Le supermarché est un peu loin, à dix minutes à pied. Le samedi, il y a un marché sur la place, en face de l'église.
+</details>
 
-b) Samedi matin, je vais faire les courses au marché. L'après-midi, je vais visiter un musée avec mon ami Luca. Le soir, nous allons manger au restaurant. Dimanche, je vais me reposer. Je ne vais pas travailler !
+**b)** Écris les phrases au futur proche. (*Scrivi le frasi al futuro prossimo.*)
+
+1. Ce soir, nous mangeons chez Paul.
+2. Demain matin, tu fais les courses ?
+3. La semaine prochaine, ils ne travaillent pas.
+4. Ce week-end, elle visite le musée.
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Ce soir, nous allons manger chez Paul.
+2. Demain matin, tu vas faire les courses ?
+3. La semaine prochaine, ils ne vont pas travailler.
+4. Ce week-end, elle va visiter le musée.
+
+</details>
+
+**c)** Écris ces nombres en lettres. (*Scrivi questi numeri in lettere.*)
+
+1. 72
+2. 80
+3. 86
+4. 91
+5. 100
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. soixante-douze · 2. quatre-vingts · 3. quatre-vingt-six · 4. quatre-vingt-onze · 5. cent
+
+</details>
+
+**d)** Traduis en français. (*Traduci in francese.*)
+
+1. (*Mi scusi, c'è una farmacia qui vicino?*)
+2. (*Sì, vada dritto, e prenda la seconda strada a sinistra.*)
+3. (*È lontano? No, è a cinque minuti a piedi, accanto alla posta.*)
+4. (*Stasera non esco: torno a casa.*)
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Excusez-moi, il y a une pharmacie près d'ici ?
+2. Oui, allez tout droit, et prenez la deuxième rue à gauche.
+3. C'est loin ? — Non, c'est à cinq minutes à pied, à côté de la poste.
+4. Ce soir, je ne vais pas sortir : je rentre chez moi.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md). (*Per ripassare, le tabelle delle lezioni 1-5 sono nella pagina [Riepilogo delle lezioni 1-5](resume-01-05.md), e gli esercizi di scrittura nella pagina [Scrittura — lezioni 1-5](ecriture-01-05.md).*)
 
 ---
 

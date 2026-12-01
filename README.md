@@ -16,6 +16,9 @@ Each lesson is written in three versions: with the Italian translation, with the
 translation, and French only. On the website they are one page per lesson, where you choose
 the translation; the markdown files are in [`lessons/`](lessons).
 
+After lesson 5 come a **summary** of lessons 1–5, in tables, and a page of **writing
+exercises** for lessons 1–5; there will be one of each every five lessons.
+
 ## Stories
 
 Longer stories to read and listen to after lesson 5, one for each genre: *La clé d'argent*
@@ -85,7 +88,7 @@ speakers. It has two parts:
 1. **Apprenons (Impariamo, Let's learn)** — new words, concepts and rules. The voice reads every
    word or sentence in French, then in the translation, then says the French again and leaves
    a pause for you to repeat aloud. It asks you to repeat only once, at the start of the track. The part ends with pen-and-paper
-   exercises, including a writing exercise.
+   exercises, the last of which reviews the whole lesson.
 2. **Lire et écouter (Leggere e ascoltare, Read and listen)** — dialogues, stories and sentences.
    Listen first without reading (the track plays the French only), then listen again
    line by line with the translation, then read the text and answer the questions.
@@ -99,7 +102,19 @@ Conventions used in the text:
   sentence is followed by its Italian (or English) translation in *(italic between parentheses)*.
 - New words are in **bold**.
 - Headings are translated too.
-- The whole lesson has audio, except the solutions and the summary tables.
+- The whole lesson has audio, except the solutions.
+
+### Summary and writing pages
+
+Every five lessons there are two more pages, written like the lessons (Italian and English
+versions, French-only version generated) but without audio:
+
+- **Résumé** (`resume-01-05.md`): everything the five lessons teach, in tables — words,
+  conjugations, rules with an example. The lessons themselves have no summary tables.
+- **Écriture** (`ecriture-01-05.md`): the writing exercises, one for each lesson and a last one on
+  all five, each with an example as its solution.
+
+The website lists them right after the last lesson of their block.
 
 ### English version
 

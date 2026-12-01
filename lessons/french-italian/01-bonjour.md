@@ -192,22 +192,6 @@ Pour poser une question, il suffit de monter la voix à la fin de la phrase, com
 - **Elles sont françaises.** (*Sono francesi.*)
 <!-- /audio -->
 
-#### Résumé : le verbe être (*Riepilogo: il verbo essere*)
-
-<!-- bilingual -->
-| Français | Italiano |
-|---|---|
-| je suis | io sono |
-| tu es | tu sei |
-| il / elle est | lui / lei è |
-| nous sommes | noi siamo |
-| vous êtes | voi siete / Lei è |
-| ils / elles sont | loro sono |
-<!-- /bilingual -->
-<!-- french-only
-je suis · tu es · il / elle est · nous sommes · vous êtes · ils / elles sont
--->
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -299,33 +283,81 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 
 </details>
 
-### Exercice 5 — Écriture (*Esercizio 5 — Scrittura*)
+### Exercice 5 — Révision de la leçon (*Esercizio 5 — Ripasso della lezione*)
 
-**a)** Écris cinq ou six phrases pour te présenter : salue, dis comment tu t'appelles, ta nationalité, d'où tu viens, où tu habites, et dis au revoir. (*Scrivi cinque o sei frasi per presentarti: saluta, di' come ti chiami, la tua nazionalità, di dove sei, dove abiti, e saluta.*)
+Cet exercice révise toute la leçon. (*Questo esercizio ripassa tutta la lezione.*)
 
-**b)** Écris un petit dialogue formel, de six à huit répliques. Tu arrives le soir dans un hôtel, à Paris. (*Scrivi un breve dialogo formale, di sei-otto battute. Arrivi la sera in un albergo, a Parigi.*) Tu dis bonsoir, le réceptionniste te demande ton nom et si tu es italien, puis vous vous dites au revoir. (*Saluti, il receptionist ti chiede come ti chiami e se sei italiano, poi vi salutate.*)
+**a)** Complète le dialogue. (*Completa il dialogo.*) C'est le matin, dans une école de langues, à Paris. (*È mattina, in una scuola di lingue, a Parigi.*)
 
-Lis à voix haute ce que tu as écrit. (*Leggi ad alta voce quello che hai scritto.*)
+- ___, madame !
+- Bonjour, monsieur. Comment ___-vous ?
+- Je ___ bien, merci. Et ___ ?
+- Très bien, merci. Comment vous ___-vous ?
+- Je m'appelle Carlos. Je ___ espagnol, je suis ___ Madrid.
+- ___, Carlos. Moi, c'est madame Leroy. Vous habitez ___ Paris ?
+- Oui. Et vous, vous ___ française ?
+- Oui, je suis ___. Au revoir, et à ___ !
 
 <details>
 <summary><b>Solution (<i>Soluzione</i>)</b></summary>
 
-**Exemple** (*esempio*)
+Bonjour · allez · vais, vous · appelez · suis, de · Enchantée · à · êtes · française · demain (ou : bientôt)
 
-a) Bonjour ! Je m'appelle Giulia. Je suis italienne. Je suis de Bologne, mais j'habite à Milan. Au revoir et à bientôt !
+</details>
 
-b)
-- Bonsoir, monsieur.
-- Bonsoir, madame. Comment vous appelez-vous, s'il vous plaît ?
-- Je m'appelle Giulia Bianchi.
-- Vous êtes italienne ?
-- Oui, je suis italienne. Je suis de Bologne.
-- Merci, madame. Bonne nuit !
-- Merci beaucoup. Bonne nuit, monsieur !
+**b)** Écris les phrases de façon formelle, avec **vous**. (*Riscrivi le frasi in modo formale.*)
+
+1. Salut ! Ça va ?
+2. Comment tu t'appelles ?
+3. Tu es italien ?
+4. Et toi ? Tu es de Rome ?
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Bonjour ! Comment allez-vous ?
+2. Comment vous appelez-vous ?
+3. Vous êtes italien ?
+4. Et vous ? Vous êtes de Rome ?
+
+</details>
+
+**c)** La prononciation : dans chaque mot, la dernière lettre est-elle muette ? (*La pronuncia: in ogni parola, l'ultima lettera è muta, o si pronuncia?*)
+
+1. salut
+2. bonjour
+3. beaucoup
+4. vous
+5. bonsoir
+6. espagnol
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. muette · 2. on la prononce · 3. muette · 4. muette · 5. on la prononce · 6. on la prononce
+
+</details>
+
+**d)** Réponds comme dans l'exemple. (*Rispondi come nell'esempio.*) Paul est français. Et Julie ? Elle est française.
+
+1. Marco est italien. Et Giulia ?
+2. Tom est anglais. Et Tom et Ben ?
+3. Pedro est espagnol. Et Ana et Lucía ?
+4. Hans est allemand. Et vous, madame ?
+
+<details>
+<summary><b>Solution (<i>Soluzione</i>)</b></summary>
+
+1. Elle est italienne.
+2. Ils sont anglais.
+3. Elles sont espagnoles.
+4. Je suis allemande.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md). (*Per ripassare, le tabelle delle lezioni 1-5 sono nella pagina [Riepilogo delle lezioni 1-5](resume-01-05.md), e gli esercizi di scrittura nella pagina [Scrittura — lezioni 1-5](ecriture-01-05.md).*)
 
 ---
 
