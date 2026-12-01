@@ -192,22 +192,6 @@ Pour poser une question, il suffit de monter la voix à la fin de la phrase : on
 - **Elles sont françaises.** (*They're French.*)
 <!-- /audio -->
 
-#### Résumé : le verbe être (*Summary: the verb to be*)
-
-<!-- bilingual -->
-| Français | English |
-|---|---|
-| je suis | I am |
-| tu es | you are (informal) |
-| il / elle est | he / she is |
-| nous sommes | we are |
-| vous êtes | you are (formal or plural) |
-| ils / elles sont | they are |
-<!-- /bilingual -->
-<!-- french-only
-je suis · tu es · il / elle est · nous sommes · vous êtes · ils / elles sont
--->
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -299,33 +283,81 @@ Pour chaque situation, écris si tu utilises **tu** ou **vous**. Puis écris com
 
 </details>
 
-### Exercice 5 — Écriture (*Exercise 5 — Writing*)
+### Exercice 5 — Révision de la leçon (*Exercise 5 — Lesson review*)
 
-**a)** Écris cinq ou six phrases pour te présenter : salue, dis comment tu t'appelles, ta nationalité, d'où tu viens, où tu habites, et dis au revoir. (*Write five or six sentences to introduce yourself: say hello, say your name, your nationality, where you're from, where you live, and say goodbye.*)
+Cet exercice révise toute la leçon. (*This exercise reviews the whole lesson.*)
 
-**b)** Écris un petit dialogue formel, de six à huit répliques. Tu arrives le soir dans un hôtel, à Paris. (*Write a short formal dialogue, six to eight lines long. You arrive at a hotel in Paris in the evening.*) Tu dis bonsoir, le réceptionniste te demande ton nom et ta nationalité, puis vous vous dites au revoir. (*You say good evening, the receptionist asks your name and your nationality, then you say goodbye to each other.*)
+**a)** Complète le dialogue. (*Complete the dialogue.*) C'est le matin, dans une école de langues, à Paris. (*It's morning, in a language school, in Paris.*)
 
-Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
+- ___, madame !
+- Bonjour, monsieur. Comment ___-vous ?
+- Je ___ bien, merci. Et ___ ?
+- Très bien, merci. Comment vous ___-vous ?
+- Je m'appelle Carlos. Je ___ espagnol, je suis ___ Madrid.
+- ___, Carlos. Moi, c'est madame Leroy. Vous habitez ___ Paris ?
+- Oui. Et vous, vous ___ française ?
+- Oui, je suis ___. Au revoir, et à ___ !
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple** (*example*)
+Bonjour · allez · vais, vous · appelez · suis, de · Enchantée · à · êtes · française · demain (ou : bientôt)
 
-a) Bonjour ! Je m'appelle Emma. Je suis américaine. Je suis de Boston, mais j'habite à New York. Au revoir et à bientôt !
+</details>
 
-b)
-- Bonsoir, monsieur.
-- Bonsoir, madame. Comment vous appelez-vous, s'il vous plaît ?
-- Je m'appelle Emma Miller.
-- Vous êtes américaine ?
-- Oui, je suis américaine. Je suis de Boston.
-- Merci, madame. Bonne nuit !
-- Merci beaucoup. Bonne nuit, monsieur !
+**b)** Écris les phrases de façon formelle, avec **vous**. (*Rewrite the sentences in the formal way.*)
+
+1. Salut ! Ça va ?
+2. Comment tu t'appelles ?
+3. Tu es italien ?
+4. Et toi ? Tu es de Rome ?
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Bonjour ! Comment allez-vous ?
+2. Comment vous appelez-vous ?
+3. Vous êtes italien ?
+4. Et vous ? Vous êtes de Rome ?
+
+</details>
+
+**c)** La prononciation : dans chaque mot, la dernière lettre est-elle muette ? (*Pronunciation: in each word, is the last letter silent, or is it pronounced?*)
+
+1. salut
+2. bonjour
+3. beaucoup
+4. vous
+5. bonsoir
+6. espagnol
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. muette · 2. on la prononce · 3. muette · 4. muette · 5. on la prononce · 6. on la prononce
+
+</details>
+
+**d)** Réponds comme dans l'exemple. (*Answer as in the example.*) Paul est français. Et Julie ? Elle est française.
+
+1. Marco est italien. Et Giulia ?
+2. Tom est anglais. Et Tom et Ben ?
+3. Pedro est espagnol. Et Ana et Lucía ?
+4. Hans est allemand. Et vous, madame ?
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Elle est italienne.
+2. Ils sont anglais.
+3. Elles sont espagnoles.
+4. Je suis allemande.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md). (*To review, the tables of lessons 1–5 are on the page [Summary of lessons 1–5](resume-01-05.md), and the writing exercises on the page [Writing — lessons 1–5](ecriture-01-05.md).*)
 
 ---
 

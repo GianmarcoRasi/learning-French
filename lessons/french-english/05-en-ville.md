@@ -186,41 +186,6 @@ Avec **de**, c'est comme avec **à** : **de** et **le** deviennent **du**, et **
 - **en face de l'hôpital** (*across from the hospital*)
 <!-- /audio -->
 
-#### Résumé : le verbe aller (*Summary: the verb to go*)
-
-<!-- bilingual -->
-| Français | English |
-|---|---|
-| je vais | I go |
-| tu vas | you go |
-| il / elle / on va | he / she goes, we go (with *on*) |
-| nous allons | we go |
-| vous allez | you go (plural or formal) |
-| ils / elles vont | they go |
-<!-- /bilingual -->
-<!-- french-only
-je vais · tu vas · il / elle / on va · nous allons · vous allez · ils / elles vont
--->
-
-#### Résumé : à et de avec l'article (*Summary: à and de with the article*)
-
-| | le | la | l' | les |
-|---|---|---|---|---|
-| à | au | à la | à l' | aux |
-| de | du | de la | de l' | des |
-
-#### Résumé : les nombres (*Summary: numbers*)
-
-| | |
-|---|---|
-| 70 | soixante-dix |
-| 71 | soixante et onze |
-| 80 | quatre-vingts |
-| 81 | quatre-vingt-un |
-| 90 | quatre-vingt-dix |
-| 91 | quatre-vingt-onze |
-| 100 | cent |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -330,26 +295,73 @@ b) 1. 76 · 2. 84 · 3. 98 · 4. 71
 
 </details>
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+### Exercice 6 — Révision de la leçon (*Exercise 6 — Lesson review*)
 
-**a)** Décris ton quartier en six à huit phrases : qu'est-ce qu'il y a ? Où sont les lieux ? (*Describe your neighborhood in six to eight sentences: what is there? Where are the places?*) Utilise **près de**, **à côté de** et **en face de**. (*Use **près de**, **à côté de** and **en face de**.*)<!-- en: Use the words for near, next to, and across from. -->
+Cet exercice révise toute la leçon. (*This exercise reviews the whole lesson.*)
 
-**b)** Écris ce que tu vas faire ce week-end, en cinq phrases, avec le futur proche. (*Write what you're going to do this weekend, in five sentences, using the near future.*)
+**a)** Complète le texte avec le verbe **aller**, et avec **au**, **à la**, **à l'**, **aux**, **du**, **de la**, **de l'** ou **des**. (*Complete the text with the verb to go, and with the right preposition, joined to the article.*)
 
-Lis à voix haute ce que tu as écrit. (*Read out loud what you wrote.*)
+Ce samedi, je ___ ___ marché, et ma sœur ___ ___ banque. L'après-midi, nous ___ ___ musée. Le musée est à côté ___ parc, en face ___ église. Le soir, mes parents ___ ___ cinéma.
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple** (*example*)
+vais au · va à la · allons au · du · de l' · vont au
 
-a) J'habite dans un quartier calme, près de la gare. Dans ma rue, il y a une boulangerie et une pharmacie. La pharmacie est à côté de la boulangerie. En face de chez moi, il y a un petit parc. Le supermarché est un peu loin, à dix minutes à pied. Le samedi, il y a un marché sur la place, en face de l'église.
+</details>
 
-b) Samedi matin, je vais faire les courses au marché. L'après-midi, je vais visiter un musée avec mon ami Luca. Le soir, nous allons manger au restaurant. Dimanche, je vais me reposer. Je ne vais pas travailler !
+**b)** Écris les phrases au futur proche. (*Write the sentences in the near future.*)
+
+1. Ce soir, nous mangeons chez Paul.
+2. Demain matin, tu fais les courses ?
+3. La semaine prochaine, ils ne travaillent pas.
+4. Ce week-end, elle visite le musée.
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Ce soir, nous allons manger chez Paul.
+2. Demain matin, tu vas faire les courses ?
+3. La semaine prochaine, ils ne vont pas travailler.
+4. Ce week-end, elle va visiter le musée.
+
+</details>
+
+**c)** Écris ces nombres en lettres. (*Write these numbers in words.*)
+
+1. 72
+2. 80
+3. 86
+4. 91
+5. 100
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. soixante-douze · 2. quatre-vingts · 3. quatre-vingt-six · 4. quatre-vingt-onze · 5. cent
+
+</details>
+
+**d)** Traduis en français. (*Translate into French.*)
+
+1. (*Excuse me, is there a pharmacy near here?*)
+2. (*Yes, go straight on, and take the second street on the left.*)
+3. (*Is it far? No, it's five minutes' walk, next to the post office.*)
+4. (*Tonight I'm not going out: I'm going home.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Excusez-moi, il y a une pharmacie près d'ici ?
+2. Oui, allez tout droit, et prenez la deuxième rue à gauche.
+3. C'est loin ? — Non, c'est à cinq minutes à pied, à côté de la poste.
+4. Ce soir, je ne vais pas sortir : je rentre chez moi.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md). (*To review, the tables of lessons 1–5 are on the page [Summary of lessons 1–5](resume-01-05.md), and the writing exercises on the page [Writing — lessons 1–5](ecriture-01-05.md).*)
 
 ---
 

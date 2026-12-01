@@ -181,18 +181,6 @@ Pour répondre « oui » à une question négative, on ne dit pas **oui**, mais 
 - **Si, j'aime le chocolat !**
 <!-- /audio -->
 
-#### Résumé : les verbes en -er
-
-je parle · tu parles · il / elle parle · nous parlons · vous parlez · ils / elles parlent
-
-#### Résumé : les possessifs
-
-| | Masculin | Féminin | Pluriel |
-|---|---|---|---|
-| je | mon | ma | mes |
-| tu | ton | ta | tes |
-| il / elle | son | sa | ses |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -308,26 +296,77 @@ b) 1. ton · 2. son · 3. ses · 4. ta
 
 </details>
 
-### Exercice 6 — Écriture
+### Exercice 6 — Révision de la leçon
 
-**a)** Présente ta famille en six à huit phrases : comment ils s'appellent, quel âge ils ont, où ils habitent, où ils travaillent, et ce qu'ils aiment.
+Cet exercice révise toute la leçon.
 
-**b)** Écris cinq choses que tu aimes, et cinq choses que tu n'aimes pas.
+**a)** La famille : complète.
 
-Lis à voix haute ce que tu as écrit.
+1. Le père de mon père, c'est mon ___.
+2. La sœur de ma mère, c'est ma ___.
+3. Le fils de mon oncle, c'est mon ___.
+4. Les parents de mes parents, ce sont mes ___.
+5. La fille de mes parents, c'est ma ___… ou moi !
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple**
+1. grand-père · 2. tante · 3. cousin · 4. grands-parents · 5. sœur
 
-a) Mon père s'appelle Luigi. Il travaille dans une banque. Ma mère s'appelle Anna. Elle ne travaille pas. Mes parents habitent à Florence. J'ai une sœur, Chiara. Elle étudie la médecine à Bologne. Elle aime beaucoup la musique.
+</details>
 
-b) J'aime le café, la mer, le cinéma, le chocolat et voyager. Je n'aime pas le thé, la pluie, le football, la télévision et travailler le dimanche.
+**b)** Complète le texte avec un possessif, ou avec le verbe au présent.
+
+Je m'appelle Lucas. ___ parents ___ (habiter) à Lille. ___ père ___ (travailler) à Paris, et ___ mère ___ (étudier) l'anglais. J'ai une sœur, Léa. ___ mari s'appelle Karim. Ils ___ (aimer) beaucoup ___ musique, mais ils n'ont pas ___ enfants. Et toi, ___ parents ___ (parler) français ?
+
+<details>
+<summary><b>Solution</b></summary>
+
+Mes · habitent · Mon · travaille · ma · étudie · Son · aiment · la · d' · tes · parlent
+
+</details>
+
+**c)** Réponds avec la forme négative.
+
+1. Tu aimes le thé ?
+2. Vous avez des enfants ? — Tu réponds pour toi et ton mari, ou ta femme.
+3. Ton frère travaille ici ?
+4. Tes cousins habitent à Rome ?
+5. Elle est française ?
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Non, je n'aime pas le thé.
+2. Non, nous n'avons pas d'enfants.
+3. Non, mon frère ne travaille pas ici.
+4. Non, mes cousins n'habitent pas à Rome.
+5. Non, elle n'est pas française.
+
+</details>
+
+**d)** Écris la question.
+
+1. ___ ? — J'habite à Lyon.
+2. ___ ? — C'est mon cousin.
+3. ___ ? — Oui, je parle anglais.
+4. ___ ? — Je m'appelle Inès.
+5. ___ ? — Si, j'aime le chocolat !
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Où est-ce que tu habites ? (ou : Tu habites où ?)
+2. Qui est-ce ?
+3. Est-ce que tu parles anglais ? (ou : Tu parles anglais ?)
+4. Comment tu t'appelles ?
+5. Tu n'aimes pas le chocolat ?
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md).
 
 ---
 

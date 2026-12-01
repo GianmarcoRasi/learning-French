@@ -200,17 +200,6 @@ Pour dire l'âge, le français utilise le verbe **avoir**, comme l'italien. Le m
 - **Ils ont deux enfants.**
 <!-- /audio -->
 
-#### Résumé : le verbe avoir
-
-j'ai · tu as · il / elle a · nous avons · vous avez · ils / elles ont
-
-#### Résumé : les articles
-
-| | Masculin | Féminin | Pluriel |
-|---|---|---|---|
-| Indéfini | un | une | des |
-| Défini | le (l') | la (l') | les |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -336,26 +325,74 @@ b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
 
 </details>
 
-### Exercice 6 — Écriture
+### Exercice 6 — Révision de la leçon
 
-**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont.
+Cet exercice révise toute la leçon.
 
-**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? Utilise **il y a**, **sur**, **sous** et **dans**. Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article.
+**a)** Complète le texte avec un article, **c'est**, **il y a**, ou le verbe **avoir**.
 
-Lis à voix haute ce que tu as écrit.
+Voici Théo. Il ___ dix-sept ans. Dans la chambre de Théo, ___ un lit, ___ table et deux chaises. Sur ___ table, il y a ___ livres et ___ ordinateur. Et sous le lit, qu'est-ce que c'est ? ___ un sac. Dans ___ sac, il y a des clés et ___ téléphone. Le chat de Théo s'appelle Minou. Il ___ trois ans.
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple**
+a · il y a · une · la · des · un · C'est · le · un · a
 
-a) Bonjour ! Je m'appelle Marco. J'ai vingt ans. Je suis italien, je suis de Turin. J'ai une sœur. Elle a seize ans.
+</details>
 
-b) Dans mon sac, il y a un téléphone, des clés et un livre. Il y a aussi une pomme. Sur la table, il y a un ordinateur. Sous la table, il y a une chaise.
+**b)** Calcule, et écris le résultat en lettres.
+
+1. 3 + 4 = ___
+2. 10 + 6 = ___
+3. 6 + 6 = ___
+4. 9 + 9 = ___
+5. 11 + 4 = ___
+6. 13 + 7 = ___
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. sept · 2. seize · 3. douze · 4. dix-huit · 5. quinze · 6. vingt
+
+</details>
+
+**c)** Les voyelles nasales : dans chaque paire, quel mot a une voyelle nasale ?
+
+1. un, une
+2. bonne, bon
+3. italien, italienne
+4. cinq, six
+5. douze, onze
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. un · 2. bon · 3. italien · 4. cinq · 5. onze
+
+</details>
+
+**d)** Traduis en français.
+
+1. (*Che cosa c'è sotto la sedia? C'è una borsa.*)
+2. (*Quanti anni ha Paul? Ha undici anni.*)
+3. (*Hanno un cane, e noi abbiamo due gatti.*)
+4. (*Sono di Lione, e hanno vent'anni.*)
+5. (*Sono dei libri. Quanto costano? Costano otto euro.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Qu'est-ce qu'il y a sous la chaise ? — Il y a un sac.
+2. Paul a quel âge ? (ou : Quel âge a Paul ?) — Il a onze ans.
+3. Ils ont un chien, et nous avons deux chats.
+4. Ils sont de Lyon, et ils ont vingt ans.
+5. Ce sont des livres. — C'est combien ? — C'est huit euros.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md).
 
 ---
 

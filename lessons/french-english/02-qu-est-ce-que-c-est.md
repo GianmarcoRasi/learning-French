@@ -206,29 +206,6 @@ Pour dire l'âge, le français utilise le verbe **avoir**, et pas le verbe **êt
 - **Ils ont deux enfants.** (*They have two children.*)
 <!-- /audio -->
 
-#### Résumé : le verbe avoir (*Summary: the verb to have*)
-
-<!-- bilingual -->
-| Français | English |
-|---|---|
-| j'ai | I have |
-| tu as | you have (informal) |
-| il / elle a | he / she has |
-| nous avons | we have |
-| vous avez | you have (plural or formal) |
-| ils / elles ont | they have |
-<!-- /bilingual -->
-<!-- french-only
-j'ai · tu as · il / elle a · nous avons · vous avez · ils / elles ont
--->
-
-#### Résumé : les articles (*Summary: articles*)
-
-| | Masculin | Féminin | Pluriel |
-|---|---|---|---|
-| Indéfini | un | une | des |
-| Défini | le (l') | la (l') | les |
-
 ---
 
 <!-- audio:repeat 06-exercices -->
@@ -354,26 +331,74 @@ b) 1. le · 2. la · 3. l' · 4. l' · 5. les · 6. le
 
 </details>
 
-### Exercice 6 — Écriture (*Exercise 6 — Writing*)
+### Exercice 6 — Révision de la leçon (*Exercise 6 — Lesson review*)
 
-**a)** Présente-toi en cinq ou six phrases : comment tu t'appelles, quel âge tu as, d'où tu viens, si tu as des frères et sœurs, et quel âge ils ont. (*Introduce yourself in five or six sentences: your name, how old you are, where you're from, whether you have any brothers and sisters, and how old they are.*)
+Cet exercice révise toute la leçon. (*This exercise reviews the whole lesson.*)
 
-**b)** Décris ton sac ou ta table en quatre ou cinq phrases : qu'est-ce qu'il y a ? (*Describe your bag or your table in four or five sentences: what's there?*) Utilise **il y a**, **sur**, **sous** et **dans**. (*Use **il y a**, **sur**, **sous** and **dans**.*)<!-- en: Use the words for there is, on, under, and in. --> Si tu ne connais pas le nom d'un objet, cherche-le dans le dictionnaire, et écris-le avec son article. (*If you don't know the name of an object, look it up in the dictionary, and write it with its article.*)
+**a)** Complète le texte avec un article, **c'est**, **il y a**, ou le verbe **avoir**. (*Complete the text with an article, with it is, with there is, or with the verb to have.*)
 
-Lis à voix haute ce que tu as écrit. (*Read what you wrote out loud.*)
+Voici Théo. Il ___ dix-sept ans. Dans la chambre de Théo, ___ un lit, ___ table et deux chaises. Sur ___ table, il y a ___ livres et ___ ordinateur. Et sous le lit, qu'est-ce que c'est ? ___ un sac. Dans ___ sac, il y a des clés et ___ téléphone. Le chat de Théo s'appelle Minou. Il ___ trois ans.
 
 <details>
 <summary><b>Solution</b></summary>
 
-**Exemple** (*example*)
+a · il y a · une · la · des · un · C'est · le · un · a
 
-a) Bonjour ! Je m'appelle Marco. J'ai vingt ans. Je suis italien, je suis de Turin. J'ai une sœur. Elle a seize ans.
+</details>
 
-b) Dans mon sac, il y a un téléphone, des clés et un livre. Il y a aussi une pomme. Sur la table, il y a un ordinateur. Sous la table, il y a une chaise.
+**b)** Calcule, et écris le résultat en lettres. (*Work out the sums, and write the result in words.*)
+
+1. 3 + 4 = ___
+2. 10 + 6 = ___
+3. 6 + 6 = ___
+4. 9 + 9 = ___
+5. 11 + 4 = ___
+6. 13 + 7 = ___
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. sept · 2. seize · 3. douze · 4. dix-huit · 5. quinze · 6. vingt
+
+</details>
+
+**c)** Les voyelles nasales : dans chaque paire, quel mot a une voyelle nasale ? (*Nasal vowels: in each pair, which word has a nasal vowel?*)
+
+1. un, une
+2. bonne, bon
+3. italien, italienne
+4. cinq, six
+5. douze, onze
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. un · 2. bon · 3. italien · 4. cinq · 5. onze
+
+</details>
+
+**d)** Traduis en français. (*Translate into French.*)
+
+1. (*What is under the chair? There is a bag.*)
+2. (*How old is Paul? He is eleven.*)
+3. (*They have a dog, and we have two cats.*)
+4. (*They are from Lyon, and they are twenty.*)
+5. (*They are books. How much are they? They are eight euros.*)
+
+<details>
+<summary><b>Solution</b></summary>
+
+1. Qu'est-ce qu'il y a sous la chaise ? — Il y a un sac.
+2. Paul a quel âge ? (ou : Quel âge a Paul ?) — Il a onze ans.
+3. Ils ont un chien, et nous avons deux chats.
+4. Ils sont de Lyon, et ils ont vingt ans.
+5. Ce sont des livres. — C'est combien ? — C'est huit euros.
 
 </details>
 
 <!-- /audio -->
+
+Pour réviser, les tableaux des leçons 1 à 5 sont dans la page [Résumé des leçons 1 à 5](resume-01-05.md), et les exercices d'écriture dans la page [Écriture — leçons 1 à 5](ecriture-01-05.md). (*To review, the tables of lessons 1–5 are on the page [Summary of lessons 1–5](resume-01-05.md), and the writing exercises on the page [Writing — lessons 1–5](ecriture-01-05.md).*)
 
 ---
 

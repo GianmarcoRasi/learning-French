@@ -15,6 +15,10 @@ The audio files are copied with the same relative paths as in the repository.
 The old addresses of the versions (lessons/<version>/<lesson>.html) redirect to
 the lesson page, with that translation chosen.
 
+Every five lessons there is a summary page (resume-<first>-<last>.md) and a
+page of writing exercises (ecriture-<first>-<last>.md), written like the
+lessons; the home page lists them right after their last lesson.
+
 The site is published on GitHub Pages by .github/workflows/pages.yml.
 
 Usage:
@@ -53,6 +57,11 @@ GENRES = [
     ("science-fiction", "Science-fiction (<em>Fantascienza</em>) (<em>Sci-fi</em>)"),
     ("amour", "Amour (<em>Romantico</em>) (<em>Romance</em>)"),
 ]
+
+# The review pages of each block of five lessons: resume-01-05 (the summary
+# tables) and ecriture-01-05 (the writing exercises), listed after lesson 5.
+REVIEW = re.compile(r"^(?P<kind>resume|ecriture)-(?P<first>\d+)-(?P<last>\d+)$")
+REVIEW_ORDER = ["resume", "ecriture"]
 
 KOFI = "https://ko-fi.com/qwark992"
 SUPPORT = {
@@ -956,8 +965,14 @@ def build(out):
         name = re.sub(r"^Histoire .*? — ", "", name)   # the genre is in the heading
         return f'<li><a class="title" href="lessons/{stem}.html">{html.escape(name)}</a></li>'
 
-    lessons_html = [item(stem, titles) for stem, titles in sorted(lessons.items())
-                    if not stem.startswith("histoire-")]
+    # The lessons, each followed by the review pages (summary, then writing)
+    # of the block of lessons that ends with it.
+    def after(stem):
+        m = REVIEW.match(stem)
+        return (int(m["last"]), 1, REVIEW_ORDER.index(m["kind"])) if m else (int(stem.split("-")[0]), 0, 0)
+
+    course = sorted((stem for stem in lessons if re.match(r"\d+-", stem) or REVIEW.match(stem)), key=after)
+    lessons_html = [item(stem, lessons[stem]) for stem in course]
     stories_html = ""
     for key, heading in GENRES:
         stories = [item(stem, titles) for stem, titles in sorted(lessons.items())
@@ -973,7 +988,7 @@ def build(out):
             f"{STORIES_AFTER}.</em>)</p>" + stories_html
         )
     # The stories come right after the lesson they are written for.
-    split = sum(1 for stem in lessons if re.match(r"\d+-", stem) and int(stem.split("-")[0]) <= STORIES_AFTER)
+    split = sum(1 for stem in course if after(stem)[0] <= STORIES_AFTER)
     index = (
         "<h1>Apprendre le français</h1>"
         '<p class="note">Un cours de français pour les italiens et les anglophones. '
