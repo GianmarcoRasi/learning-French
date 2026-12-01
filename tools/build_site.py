@@ -178,12 +178,28 @@ h1 .play { margin-top: 0.12em; }
 .toc a.playing::after { content: " ♪"; color: var(--accent); }
 .toc-backdrop { position: fixed; inset: 0; z-index: 2; background: rgba(0, 0, 0, 0.35); }
 .toc-backdrop[hidden] { display: none; }
-@media (min-width: 1140px) {
-  .toc {
-    z-index: 0; top: var(--bar-h, 56px); width: calc(50vw - 360px - 24px); max-width: 300px;
-    transform: none; visibility: visible; background: none; border-right: 0; padding-top: 20px;
+@media (min-width: 1000px) {
+  /* Wide windows: the index is a column on the left and the lesson takes the
+     rest of the width (up to --cap); the pair is centred only when the window
+     is wider than both. ☰ folds and unfolds the index. */
+  :root {
+    --toc-w: 280px; --cap: 940px;
+    --side: max(0px, (100vw - var(--toc-w) - var(--cap) - 32px) / 2);
   }
-  .toc-head button, #toc-open, .toc-backdrop { display: none; }
+  .toc {
+    z-index: 0; top: var(--bar-h, 56px); left: var(--side); width: var(--toc-w);
+    transform: none; visibility: visible; background: none; padding-top: 20px;
+    transition: none;
+  }
+  .toc ~ main, body:has(.toc) .bar div {
+    max-width: calc(var(--cap) + 32px);
+    margin-left: calc(var(--side) + var(--toc-w)); margin-right: auto;
+  }
+  .toc-folded .toc { display: none; }
+  .toc-folded .toc ~ main, .toc-folded body:has(.toc) .bar div {
+    margin-left: auto; margin-right: auto;
+  }
+  .toc-backdrop { display: none; }
 }
 .bar {
   position: sticky; top: 0; z-index: 1; background: var(--bg);
@@ -303,17 +319,33 @@ const tocLinks = toc ? [...toc.querySelectorAll('a')] : [];
   const open = document.getElementById('toc-open');
   if (!toc) { if (open) open.hidden = true; return; }
   const backdrop = document.getElementById('toc-backdrop');
-  const wide = window.matchMedia('(min-width: 1140px)');
+  const wide = window.matchMedia('(min-width: 1000px)');
+  const root = document.documentElement;
+  // Narrow windows: the index slides in over the page.
   function show(on) {
     toc.classList.toggle('open', on);
     backdrop.hidden = !on;
-    open.setAttribute('aria-expanded', on);
+    sync();
   }
-  open.addEventListener('click', () => show(!toc.classList.contains('open')));
+  // Wide windows: the index is a column that can be folded away.
+  function fold(on) {
+    root.classList.toggle('toc-folded', on);
+    try { localStorage.setItem('tocFolded', on ? '1' : '0'); } catch (e) {}
+    sync();
+  }
+  function sync() {
+    const visible = wide.matches ? !root.classList.contains('toc-folded') : toc.classList.contains('open');
+    open.setAttribute('aria-expanded', visible);
+    open.title = visible ? 'Replier le sommaire' : 'Afficher le sommaire';
+  }
+  function toggle(on) { wide.matches ? fold(!on) : show(on); }
+  open.addEventListener('click', () => toggle(open.getAttribute('aria-expanded') !== 'true'));
   backdrop.addEventListener('click', () => show(false));
-  document.getElementById('toc-close').addEventListener('click', () => show(false));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') show(false); });
-  tocLinks.forEach(a => a.addEventListener('click', () => show(false)));
+  document.getElementById('toc-close').addEventListener('click', () => toggle(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !wide.matches) show(false); });
+  tocLinks.forEach(a => a.addEventListener('click', () => { if (!wide.matches) show(false); }));
+  wide.addEventListener('change', () => { if (wide.matches) show(false); else sync(); });
+  sync();
 
   const heads = tocLinks.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1))));
   let active = -1, queued = false;
@@ -672,6 +704,9 @@ HEAD_SCRIPT = """
   } catch (e) {}
   if (!ok.test(l || '')) l = /^it\\b/i.test(navigator.language || '') ? 'it' : '%s';
   document.documentElement.dataset.lang = l;
+  try {
+    if (localStorage.getItem('tocFolded') === '1') document.documentElement.classList.add('toc-folded');
+  } catch (e) {}
 })();
 """ % DEFAULT
 
@@ -840,7 +875,7 @@ def toc_html(toc):
     return (
         '<aside class="toc" id="toc" aria-label="Sommaire">'
         '<div class="toc-head"><span>Sommaire</span>'
-        '<button id="toc-close" type="button" aria-label="Fermer">✕</button></div>'
+        '<button id="toc-close" type="button" aria-label="Replier">✕</button></div>'
         f'<ol>{"".join(out)}</ol></aside>'
         '<div class="toc-backdrop" id="toc-backdrop" hidden></div>'
     )
